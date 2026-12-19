@@ -1,0 +1,21 @@
+# Credits
+
+The apps and this installer were made by Jay Chugstein and are under the MIT licence. They include work by others. Thank you.
+
+## In the installer
+
+| Part | By | Licence |
+| --- | --- | --- |
+| [esptool-js](https://github.com/espressif/esptool-js) | Espressif Systems | [Apache-2.0](licences/esptool-js.txt) |
+| [pako](https://github.com/nodeca/pako) | Vitaly Puzrin, Andrei Tuputcyn, and zlib's authors | [MIT and Zlib](licences/pako.txt) |
+| [md5](https://github.com/pvorb/node-md5) | Paul Vorbach | [BSD-3-Clause](licences/md5.txt) |
+
+## In the app files
+
+| Part | By | Licence |
+| --- | --- | --- |
+| [POOM firmware](https://github.com/The-POOM/the_poom) drivers and modules | THE POOM | MIT, where marked |
+| [ESP-IDF](https://github.com/espressif/esp-idf), with FreeRTOS | Espressif Systems | [Apache-2.0](licences/esp-idf.txt) (FreeRTOS: MIT) |
+| Wi-Fi motion and observer code inside the POOM firmware, in BEACON Buddies and PolterPoom | adapted by THE POOM from [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | [MIT](licences/esp32-marauder.txt) |
+
+Each app's own CREDITS.md lists everything in that app.

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jay Chugstein's POOM apps</title>
+<meta name="description" content="Plug in your POOM, pick an app and click Install.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='8' fill='%23fff'/><circle cx='8' cy='8' r='4' fill='%23000'/></svg>">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{color-scheme:dark;--line:#34383f;--hot:#35e07a}
+body{margin:0;background:#0b0c0f;color:#f2f4f7;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1040px;margin:auto;padding:40px 20px 60px}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
+h2{font-size:22px;margin:0}small{font-size:15px;font-weight:400;color:#b4bac4}
+p{margin:0}
+a{color:inherit}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:30px 0 34px;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid #f2f4f7;padding-top:12px}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-size:30px;line-height:1.1}
+.steps b{display:block}
+.steps span{color:#b4bac4}
+#apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.app{background:#15171c;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.app.this{outline:4px solid var(--hot)}
+.app img{width:100%;display:block;image-rendering:pixelated;background:#000}
+.app div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.app p{color:#c6cbd4;flex:1}
+.row{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:0!important;flex:none!important;flex-direction:row!important}
+button{font-family:inherit;font-size:17px;font-weight:700;line-height:1;min-height:48px;padding:0 26px;border:0;border-radius:12px;background:var(--hot);color:#04210f;cursor:pointer}
+button:disabled{background:#3a3f47;color:#9aa1ac;cursor:default}
+button.plain{background:#2a2e36;color:#f2f4f7}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.row a{color:#b4bac4}
+#no{background:#ffd84a;color:#221b00;border-radius:14px;padding:16px 18px;margin:26px 0 0}
+dialog{border:0;border-radius:20px;background:#1b1e24;color:inherit;padding:28px;width:min(480px,92vw)}
+dialog::backdrop{background:#000b}
+dialog h2{font-size:26px;margin-bottom:10px}
+dialog ol{margin:12px 0 0;padding-left:22px}
+dialog li{margin-bottom:8px}
+#bar{height:14px;border-radius:7px;background:#0b0c0f;overflow:hidden;margin:18px 0 10px}
+#bar i{display:block;height:100%;width:0;background:var(--hot);transition:width .2s}
+dialog .row{margin-top:20px}
+details{margin-top:38px;border-top:1px solid var(--line);padding-top:18px;color:#c6cbd4}
+summary{cursor:pointer;font-weight:700;color:#f2f4f7}
+details li{margin:8px 0}
+footer{margin-top:40px;color:#9aa1ac;font-size:15px}
+dialog details{margin-top:18px;padding-top:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;max-height:180px;overflow:auto;background:#0b0c0f;padding:10px;border-radius:8px}
+@media(max-width:640px){#apps,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<h1>Put an app on your POOM</h1>
+<p>Free apps by Jay Chugstein. No downloads, no SD card.</p>
+<p id="no" hidden></p>
+<ol class="steps">
+<li><b>Plug in your POOM</b><span>Switch it off and connect it to your computer with a USB cable, in the POOM's right-side port. Then hold A while you switch it on.</span></li>
+<li><b>Click Install</b><span>Your browser asks which device. Pick the one called “USB JTAG/serial debug unit”.</span></li>
+<li><b>Play</b><span>Switch the POOM off and on, and your app starts. To play again later: THE GAMER, then GAME SLOT, then PLAY CURRENT GAME.</span></li>
+</ol>
+<section id="apps" aria-label="Apps"></section>
+<details><summary>Questions</summary><ul>
+<li><b>Does it change my POOM?</b> It only uses the POOM's game slot. Your firmware, settings and saves stay put. Leave the app, or switch off and on, and you're back at the normal menu.</li>
+<li><b>Can I have all of them?</b> The slot holds one at a time. Come back here to swap. Your progress in each app is kept.</li>
+<li><b>Which browser?</b> Chrome, Edge or Opera, on a Windows, Mac, Linux or Chromebook computer. Safari, Firefox and phones can't talk to USB devices this way.</li>
+<li><b>It can't find my POOM.</b> Try another USB cable first, because some only charge. Then switch the POOM off, hold A, and switch it on again while it's plugged in. The screen stays dark. That's normal.</li>
+<li><b>My POOM doesn't have GAME SLOT.</b> Update it to firmware 1.0.19 or newer.</li>
+</ul></details>
+<footer>Made by <a href="https://github.com/jaychugstein">Jay Chugstein</a>. Not an official POOM page.</footer>
+</main>
+<dialog id="box"><h2 id="t"></h2><p id="m"></p><div id="bar"><i></i></div><ol id="help" hidden><li>Switch the POOM off. Leave it plugged in.</li><li>Hold <b>A</b>, and switch it on. The screen stays dark.</li><li>Click <b>Try again</b>.</li></ol><details id="more" hidden><summary>Details</summary><pre id="log"></pre><button id="copy" class="plain">Copy</button></details><div class="row"><button id="again" hidden>Try again</button><button id="close" class="plain" hidden>Close</button></div></dialog>
+<!--APPS-->
+<script src="flasher.js"></script>
+<script src="install.js"></script>
+<script>{
+const $=i=>document.getElementById(i),can='serial' in navigator;
+if(!can){$('no').hidden=false;$('no').innerHTML=/Android|iPhone|iPad|Mobile/.test(navigator.userAgent)?'<b>Open this page on a computer.</b> Phones can\'t do this part. You\'ll need Chrome or Edge.':'<b>Open this page in Chrome or Edge.</b> This browser can\'t talk to USB devices.'}
+$('apps').innerHTML=APPS.map(a=>`<article class="app" id="${a.id}"><img src="images/${a.repo}.png" alt="${a.name} title screen"><div><h2>${a.name} <small>${a.v}</small></h2><p>${a.line}</p><div class="row"><button data-a="${a.id}" ${can?'':'disabled'}>Install</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
+let now,busy=false;
+function state(t,m,{bar=false,help=false,again=false,close=false}={}){$('t').textContent=t;$('m').textContent=m;$('bar').style.display=bar?'':'none';$('help').hidden=!help;$('again').hidden=!again;$('close').hidden=!close;$('more').hidden=!again;$('log').textContent=LOG.join('\n')}
+async function go(){
+ let port;try{port=await navigator.serial.requestPort({filters:[{usbVendorId:0x303A}]})}
+ catch(e){state('No POOM picked','If it wasn\'t in the list, do this:',{help:true,again:true,close:true});if(!$('box').open)$('box').showModal();return}
+ if(!$('box').open)$('box').showModal();busy=true;state(now.name,'Starting…',{bar:true});
+ try{await install(now,port,(w,k)=>{$('bar').firstElementChild.style.width=(k*100)+'%';if(w!=='done')$('m').textContent=w+(k>.06&&k<.95?' '+Math.round(k*100)+'%':'')+' Keep it plugged in.'});
+  state(now.name+' is on your POOM','If it isn\'t playing yet, switch the POOM off and on, and it will start by itself. Next time, open THE GAMER, then GAME SLOT, then PLAY CURRENT GAME.',{close:true})}
+ catch(e){console.error(e);if(e.hello)state('Your POOM isn\'t answering','Wake it up like this:',{help:true,again:true,close:true});
+  else state('That didn\'t work',e instanceof Say?e.message:'The connection dropped. Nothing is broken: your POOM still has its normal menu. Check the cable, then:',{help:!(e instanceof Say),again:true,close:true})}
+ busy=false}
+const aim=()=>{const e=location.hash.length>1&&$(location.hash.slice(1));if(e&&e.classList.contains('app')){e.scrollIntoView({block:'center'});document.querySelectorAll('.app').forEach(a=>a.classList.toggle('this',a===e))}};addEventListener('hashchange',aim);addEventListener('load',aim);aim();
+$('apps').onclick=e=>{const b=e.target.closest('[data-a]');if(b){now=APPS.find(a=>a.id===b.dataset.a);go()}};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(LOG.join('\n'));$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('log'))}};$('again').onclick=go;$('close').onclick=()=>$('box').close();$('box').oncancel=e=>{if(busy)e.preventDefault()};
+onbeforeunload=e=>{if(busy)e.preventDefault()};
+}</script></body></html>
