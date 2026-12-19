@@ -3,7 +3,7 @@
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 const APPS=[
  {id:'MagicPoom',repo:'MAGIC-POOM',name:'MAGIC POOM',v:'0.6',line:'Ask it a question, then shake it. It already knows.'},
- {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.7',line:'A party buddy who feels the bass and dances to it.'},
+ {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.8',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.5',line:'Creatures made from the wireless signals around you.'},
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'}];
 const MAP_AT=0x8000;
