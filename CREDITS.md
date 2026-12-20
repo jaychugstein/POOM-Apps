@@ -18,4 +18,14 @@ The apps and this installer were made by Jay Chugstein and are under the MIT lic
 | [ESP-IDF](https://github.com/espressif/esp-idf), with FreeRTOS | Espressif Systems | [Apache-2.0](licences/esp-idf.txt) (FreeRTOS: MIT) |
 | Wi-Fi motion and observer code inside the POOM firmware, in BEACON Buddies and PolterPoom | adapted by THE POOM from [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | [MIT](licences/esp32-marauder.txt) |
 
+## In the Arduboy games
+
+| Part | By | Licence |
+| --- | --- | --- |
+| [Arduboy2](https://github.com/MLXXXp/Arduboy2) | Scott Allen, Kevin Bates, Chris Martinez, Josh Goebel and others | [BSD-3-Clause](licences/arduboy2.txt) |
+| [ArduboyTones](https://github.com/MLXXXp/ArduboyTones) | Scott Allen | [BSD-3-Clause](licences/arduboytones.txt) |
+| [ArduboyPlaytune](https://github.com/Arduboy/ArduboyPlaytune) | Chris J. Martinez, Kevin Bates, Josh Goebel, Scott Allen | [MIT](licences/arduboyplaytune.txt) |
+| [ArduboyFX](https://github.com/MrBlinky/ArduboyFX) | Mr.Blinky | [CC0](licences/arduboyfx.txt) |
+| POOM screen code | THE POOM | MIT |
+
 Each app's own CREDITS.md lists everything in that app.

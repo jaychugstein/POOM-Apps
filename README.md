@@ -19,6 +19,40 @@ Plug in your [POOM](https://github.com/The-POOM/the_poom), pick an app, click **
 | [![PolterPoom](images/PolterPoom.png)](https://jaychugstein.github.io/POOM-Apps/#PolterPoom) | |
 | **[PolterPoom](https://github.com/jaychugstein/PolterPoom)** Leave it in a dark room and let it hunt for ghosts. | |
 
+## My 15 Arduboy games, on the POOM
+
+All 15 of my Arduboy games, made to play on the POOM, with its lights joining in.
+
+<p align="center">
+  <a href="https://jaychugstein.github.io/POOM-Apps/#arduboy"><img src="images/install.png" alt="Install on your POOM" width="200"></a>
+</p>
+
+**[Download all 15](https://github.com/jaychugstein/POOM-Apps/raw/main/arduboy/Jay-Chugstein-Arduboy-games-for-POOM.zip)** to keep on your SD card, or pick the ones you want on [the install page](https://jaychugstein.github.io/POOM-Apps/#arduboy).
+
+| | | |
+| --- | --- | --- |
+| [![Balloon Babe](images/arduboy/BalloonBabe.png)](https://jaychugstein.github.io/POOM-Apps/#BalloonBabe) | [![Billy Graham's Bible Blaster](images/arduboy/BibleBlaster.png)](https://jaychugstein.github.io/POOM-Apps/#BibleBlaster) | [![Buck Off](images/arduboy/BuckOff.png)](https://jaychugstein.github.io/POOM-Apps/#BuckOff) |
+| **[Balloon Babe](https://github.com/jaychugstein/Balloon-Babe)** | **[Billy Graham's Bible Blaster](https://github.com/jaychugstein/Billy-Grahams-Bible-Blaster)** | **[Buck Off](https://github.com/jaychugstein/Buck-Off)** |
+| [![Cannon Father](images/arduboy/CannonFather.png)](https://jaychugstein.github.io/POOM-Apps/#CannonFather) | [![Come On Down](images/arduboy/ComeOnDown.png)](https://jaychugstein.github.io/POOM-Apps/#ComeOnDown) | [![Cryptid Cam](images/arduboy/CryptidCam.png)](https://jaychugstein.github.io/POOM-Apps/#CryptidCam) |
+| **[Cannon Father](https://github.com/jaychugstein/Cannon-Father)** | **[Come On Down](https://github.com/jaychugstein/Come-On-Down)** | **[Cryptid Cam](https://github.com/jaychugstein/Cryptid-Cam)** |
+| [![Escape From Earth](images/arduboy/EscapeFromEarth.png)](https://jaychugstein.github.io/POOM-Apps/#EscapeFromEarth) | [![Minecart Mayhem](images/arduboy/MinecartMayhem.png)](https://jaychugstein.github.io/POOM-Apps/#MinecartMayhem) | [![Past Future](images/arduboy/PastFuture.png)](https://jaychugstein.github.io/POOM-Apps/#PastFuture) |
+| **[Escape From Earth](https://github.com/jaychugstein/Escape-From-Earth)** | **[Minecart Mayhem](https://github.com/jaychugstein/Minecart-Mayhem)** | **[Past Future](https://github.com/jaychugstein/Past-Future)** |
+| [![Pocket Panfish](images/arduboy/PocketPanfish.png)](https://jaychugstein.github.io/POOM-Apps/#PocketPanfish) | [![Pocket Rocket](images/arduboy/PocketRocket.png)](https://jaychugstein.github.io/POOM-Apps/#PocketRocket) | [![Puck the Duck](images/arduboy/PuckTheDuck.png)](https://jaychugstein.github.io/POOM-Apps/#PuckTheDuck) |
+| **[Pocket Panfish](https://github.com/jaychugstein/Pocket-Panfish)** | **[Pocket Rocket](https://github.com/jaychugstein/Pocket-Rocket)** | **[Puck the Duck](https://github.com/jaychugstein/Puck-The-Duck)** |
+| [![Size Matters](images/arduboy/SizeMatters.png)](https://jaychugstein.github.io/POOM-Apps/#SizeMatters) | [![The Great Zandor](images/arduboy/TheGreatZandor.png)](https://jaychugstein.github.io/POOM-Apps/#TheGreatZandor) | [![Tire Tester](images/arduboy/TireTester.png)](https://jaychugstein.github.io/POOM-Apps/#TireTester) |
+| **[Size Matters](https://github.com/jaychugstein/Size-Matters)** | **[The Great Zandor](https://github.com/jaychugstein/The-Great-Zandor)** | **[Tire Tester](https://github.com/jaychugstein/Tire-Tester)** |
+
+### Keep them on your SD card
+
+1. Download **[all 15](https://github.com/jaychugstein/POOM-Apps/raw/main/arduboy/Jay-Chugstein-Arduboy-games-for-POOM.zip)**, or tick the ones you want on [the install page](https://jaychugstein.github.io/POOM-Apps/#arduboy).
+2. Unzip it onto your POOM's SD card. The games go in their own folder, `apps/Jay Chugstein`, so nothing else on the card is touched.
+3. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **Jay Chugstein** and pick a game.
+4. To go back to the POOM's menu, hold **A**, **B** and **Down** together for 2 seconds.
+
+Your progress in each game is saved on the SD card, in `jaychugstein/saves`, so a POOM update doesn't lose it. An update can replace the game in the game slot, so just load it again from **LOAD NEW BIN**.
+
+On the POOM, **A** is the outer button and **B** the inner one, and the games' screens use those names.
+
 ## How to install
 
 1. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/)** in **Chrome or Edge** on a computer.
@@ -40,7 +74,7 @@ Download an app from the [`apps`](apps) folder to your phone. On the POOM, open 
 
 ## For tinkerers
 
-`build` has the small project that turns each app into a single file for the game slot. Each app's own code is in its own repo. `install.js` is the installer.
+`build` has the small project that turns each app into a single file for the game slot, and `build/arduboy-games-source.zip` has the one for the Arduboy games. Each app's own code is in its own repo. `install.js` is the installer.
 
 ## Licence
 

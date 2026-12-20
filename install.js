@@ -7,6 +7,23 @@ const APPS=[
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.6',line:'Creatures made from the wireless signals around you.'},
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'}];
+/* Jay Chugstein's Arduboy games, made to play on the POOM. They go in the same game slot */
+const GAMES=[
+ {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.0',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
+ {id:'BibleBlaster',repo:'Billy-Grahams-Bible-Blaster',name:'Billy Graham’s Bible Blaster',v:'POOM 1.0',line:'Throw bibles at the heathens crossing the street.',img:'images/arduboy/BibleBlaster.png',file:'arduboy/BibleBlaster.bin'},
+ {id:'BuckOff',repo:'Buck-Off',name:'Buck Off',v:'POOM 1.0',line:'Stay on Bucky the Bull: press the button that pops up, fast.',img:'images/arduboy/BuckOff.png',file:'arduboy/BuckOff.bin'},
+ {id:'CannonFather',repo:'Cannon-Father',name:'Cannon Father',v:'POOM 1.0',line:'Fire Father out of a cannon and send him as far as he’ll go.',img:'images/arduboy/CannonFather.png',file:'arduboy/CannonFather.bin'},
+ {id:'ComeOnDown',repo:'Come-On-Down',name:'Come On Down',v:'POOM 1.0',line:'A game-show chain of bonus games where you can’t lose.',img:'images/arduboy/ComeOnDown.png',file:'arduboy/ComeOnDown.bin'},
+ {id:'CryptidCam',repo:'Cryptid-Cam',name:'Cryptid Cam',v:'POOM 1.0',line:'Photograph Bigfoot, Nessie and friends for Agent Sculder.',img:'images/arduboy/CryptidCam.png',file:'arduboy/CryptidCam.bin'},
+ {id:'EscapeFromEarth',repo:'Escape-From-Earth',name:'Escape From Earth',v:'POOM 1.0',line:'Fly Glorb’s saucer through one long course and into the mothership.',img:'images/arduboy/EscapeFromEarth.png',file:'arduboy/EscapeFromEarth.bin'},
+ {id:'MinecartMayhem',repo:'Minecart-Mayhem',name:'Minecart Mayhem',v:'POOM 1.0',line:'Race your cart down through the mine and jump the gaps.',img:'images/arduboy/MinecartMayhem.png',file:'arduboy/MinecartMayhem.bin'},
+ {id:'PastFuture',repo:'Past-Future',name:'Past Future',v:'POOM 1.0',line:'Tell the Oracle your birthday and he reads your life back to you.',img:'images/arduboy/PastFuture.png',file:'arduboy/PastFuture.bin'},
+ {id:'PocketPanfish',repo:'Pocket-Panfish',name:'Pocket Panfish',v:'POOM 1.0',line:'Derby night with Loony Larry: catch one of each kind of fish.',img:'images/arduboy/PocketPanfish.png',file:'arduboy/PocketPanfish.bin'},
+ {id:'PocketRocket',repo:'Pocket-Rocket',name:'Pocket Rocket',v:'POOM 1.0',line:'Land a tiny rocket gently on its pad, 100 levels around the world.',img:'images/arduboy/PocketRocket.png',file:'arduboy/PocketRocket.bin'},
+ {id:'PuckTheDuck',repo:'Puck-The-Duck',name:'Puck the Duck',v:'POOM 1.0',line:'Drop Puck down a tall game-show board into a prize slot.',img:'images/arduboy/PuckTheDuck.png',file:'arduboy/PuckTheDuck.bin'},
+ {id:'SizeMatters',repo:'Size-Matters',name:'Size Matters',v:'POOM 1.0',line:'Which is bigger? Judge things by their pixels, and cut them in half.',img:'images/arduboy/SizeMatters.png',file:'arduboy/SizeMatters.bin'},
+ {id:'TheGreatZandor',repo:'The-Great-Zandor',name:'The Great Zandor',v:'POOM 1.0',line:'Pick a thing you can see. Zandor guesses it in 21 questions.',img:'images/arduboy/TheGreatZandor.png',file:'arduboy/TheGreatZandor.bin'},
+ {id:'TireTester',repo:'Tire-Tester',name:'Tire Tester',v:'POOM 1.0',line:'Rev a tire, hit the ramp and see how far it flies.',img:'images/arduboy/TireTester.png',file:'arduboy/TireTester.bin'}];
 const MAP_AT=0x8000;
 class Say extends Error{}
 
@@ -63,8 +80,8 @@ async function install(app,port,show,F=window.POOMFLASH){
  LOG.length=0;log(app.id+' '+app.v+' | '+navigator.userAgent);
  show('Getting '+app.name+'…',0);
  let bin;
- if(window.POOMAPPS)bin=Uint8Array.from(atob(window.POOMAPPS[app.id]),c=>c.charCodeAt(0));
- else{const r=await fetch('apps/'+app.id+'.bin',{cache:'no-cache'});if(!r.ok)throw new Say("Couldn't download the app. Check your internet and try again.");bin=new Uint8Array(await r.arrayBuffer())}
+ if(window.POOMAPPS&&window.POOMAPPS[app.id])bin=Uint8Array.from(atob(window.POOMAPPS[app.id]),c=>c.charCodeAt(0));
+ else{const r=await fetch(app.file||'apps/'+app.id+'.bin',{cache:'no-cache'});if(!r.ok)throw new Say("Couldn't download the app. Check your internet and try again.");bin=new Uint8Array(await r.arrayBuffer())}
  show('Saying hello to your POOM…',.02);
  const {poom,shut}=await hello(port,F,show);
  try{
@@ -92,3 +109,21 @@ async function install(app,port,show,F=window.POOMFLASH){
  }catch(e){log('Failed: '+e.message);throw e}
  finally{await shut()}
 }
+
+/* a zip of the picked games, laid out for the SD card: apps/Jay Chugstein/<game>.bin (stored, not squeezed: they barely shrink) */
+async function zipGames(list,show){
+ const enc=new TextEncoder(),parts=[],dir=[];let at=0;
+ const le=(n,b)=>{const a=new Uint8Array(b);for(let i=0;i<b;i++)a[i]=n>>>(8*i)&255;return a};
+ for(const[i,g]of list.entries()){
+  show&&show(i,list.length);
+  const r=await fetch(g.file,{cache:'no-cache'});if(!r.ok)throw new Say("Couldn't download "+g.name+". Check your internet and try again.");
+  const data=new Uint8Array(await r.arrayBuffer()),name=enc.encode(SD_DIR+g.id+'.bin'),crc=crc32(data,0);
+  const head=[le(0x04034b50,4),le(20,2),le(0x800,2),le(0,2),le(0,4),le(crc,4),le(data.length,4),le(data.length,4),le(name.length,2),le(0,2),name];
+  dir.push([le(0x02014b50,4),le(20,2),le(20,2),le(0x800,2),le(0,2),le(0,4),le(crc,4),le(data.length,4),le(data.length,4),le(name.length,2),le(0,2),le(0,2),le(0,2),le(0,2),le(0,4),le(at,4),name]);
+  for(const h of head){parts.push(h);at+=h.length}parts.push(data);at+=data.length;
+ }
+ const start=at;let size=0;for(const d of dir)for(const h of d){parts.push(h);size+=h.length}
+ parts.push(le(0x06054b50,4),le(0,2),le(0,2),le(dir.length,2),le(dir.length,2),le(size,4),le(start,4),le(0,2));
+ return new Blob(parts,{type:'application/zip'});
+}
+const SD_DIR='apps/Jay Chugstein/';

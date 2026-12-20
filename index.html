@@ -43,11 +43,20 @@ summary{cursor:pointer;font-weight:700;color:#f2f4f7}
 details li{margin:8px 0}
 footer{margin-top:40px;color:#9aa1ac;font-size:15px}
 dialog details{margin-top:18px;padding-top:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;max-height:180px;overflow:auto;background:#0b0c0f;padding:10px;border-radius:8px}
-@media(max-width:640px){#apps,.steps{grid-template-columns:minmax(0,1fr)}}
+#arduboy{margin-top:56px;border-top:1px solid var(--line);padding-top:34px}
+#arduboy h1{font-size:clamp(28px,5vw,42px)}
+#games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+#games .app div{padding:14px 16px 16px}
+.btn{display:inline-flex;align-items:center;font-weight:700;line-height:1;min-height:48px;padding:0 26px;border-radius:12px;background:#ffb02e;color:#2a1700;text-decoration:none}
+.big{margin-top:22px}
+label.pick{display:flex;gap:8px;align-items:center;color:#c6cbd4;font-size:15px;cursor:pointer}
+label.pick input{width:20px;height:20px;accent-color:#ffb02e}
+@media(max-width:900px){#games{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#apps,.steps,#games{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body><main>
 <h1>Put an app on your POOM</h1>
-<p>Free apps by Jay Chugstein. No downloads, no SD card.</p>
+<p>Free apps and games by Jay Chugstein. No downloads, no SD card. <a href="#arduboy">My 15 Arduboy games are further down.</a></p>
 <p id="no" hidden></p>
 <ol class="steps">
 <li><b>Plug in your POOM</b><span>Switch it off and connect it to your computer with a USB cable, in the POOM's right-side port. Then hold A while you switch it on.</span></li>
@@ -55,11 +64,25 @@ dialog details{margin-top:18px;padding-top:12px}pre{white-space:pre-wrap;overflo
 <li><b>Play</b><span>Switch the POOM off and on, and your app starts. To play again later: THE GAMER, then GAME SLOT, then PLAY CURRENT GAME.</span></li>
 </ol>
 <section id="apps" aria-label="Apps"></section>
+<section id="arduboy" aria-labelledby="ah">
+<h1 id="ah">My 15 Arduboy games, on the POOM</h1>
+<p>Every one of my Arduboy games, made to play on the POOM, with its lights joining in. Install one now, or keep all 15 on your SD card and swap between them on the POOM, no computer needed.</p>
+<div class="row big"><a class="btn" href="arduboy/Jay-Chugstein-Arduboy-games-for-POOM.zip" download>Download all 15</a><button id="pickdl" class="plain" disabled>Download the ones I ticked</button></div>
+<ol class="steps">
+<li><b>Put them on the SD card</b><span>Unzip it onto your POOM's SD card. The games go in their own folder, apps/Jay Chugstein, so nothing else on the card is touched.</span></li>
+<li><b>Pick one on the POOM</b><span>THE GAMER, then GAME SLOT, then LOAD NEW BIN. Open Jay Chugstein and pick a game.</span></li>
+<li><b>Back to the menu</b><span>Hold A, B and Down together for 2 seconds. Your progress in each game is saved on the SD card.</span></li>
+</ol>
+<section id="games" aria-label="Arduboy games"></section>
+</section>
 <details><summary>Questions</summary><ul>
 <li><b>Does it change my POOM?</b> It only uses the POOM's game slot. Your firmware, settings and saves stay put. Leave the app, or switch off and on, and you're back at the normal menu.</li>
 <li><b>Can I have all of them?</b> The slot holds one at a time. Come back here to swap. Your progress in each app is kept.</li>
 <li><b>Which browser?</b> Chrome, Edge or Opera, on a Windows, Mac, Linux or Chromebook computer. Safari, Firefox and phones can't talk to USB devices this way.</li>
 <li><b>It can't find my POOM.</b> Try another USB cable first, because some only charge. Then switch the POOM off, hold A, and switch it on again while it's plugged in. The screen stays dark. That's normal.</li>
+<li><b>Will a POOM update wipe my Arduboy games?</b> An update can replace whatever is in the game slot. The games on your SD card and your progress stay put, so just load the game again from LOAD NEW BIN.</li>
+<li><b>Which button is which?</b> A is the outer button and B the inner one, and the games' screens use those names. On an Arduboy the outer one is called B, so the POOM versions swap the letters on screen.</li>
+<li><b>No SD card reader?</b> On the POOM open THE ZEN, then POOM WEB, and send a game file to the apps folder from your phone. Then load it from LOAD NEW BIN.</li>
 <li><b>My POOM doesn't have GAME SLOT.</b> Update it to firmware 1.0.19 or newer.</li>
 </ul></details>
 <footer>Made by <a href="https://github.com/jaychugstein">Jay Chugstein</a>. Not an official POOM page.</footer>
@@ -71,7 +94,14 @@ dialog details{margin-top:18px;padding-top:12px}pre{white-space:pre-wrap;overflo
 <script>{
 const $=i=>document.getElementById(i),can='serial' in navigator;
 if(!can){$('no').hidden=false;$('no').innerHTML=/Android|iPhone|iPad|Mobile/.test(navigator.userAgent)?'<b>Open this page on a computer.</b> Phones can\'t do this part. You\'ll need Chrome or Edge.':'<b>Open this page in Chrome or Edge.</b> This browser can\'t talk to USB devices.'}
-$('apps').innerHTML=APPS.map(a=>`<article class="app" id="${a.id}"><img src="images/${a.repo}.png" alt="${a.name} title screen"><div><h2>${a.name} <small>${a.v}</small></h2><p>${a.line}</p><div class="row"><button data-a="${a.id}" ${can?'':'disabled'}>Install</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
+$('apps').innerHTML=APPS.map(a=>`<article class="app" id="${a.id}"><img src="${a.img||'images/'+a.repo+'.png'}" alt="${a.name} title screen"><div><h2>${a.name} <small>${a.v}</small></h2><p>${a.line}</p><div class="row"><button data-a="${a.id}" ${can?'':'disabled'}>Install</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
+$('games').innerHTML=GAMES.map(a=>`<article class="app" id="${a.id}"><img src="${a.img}" alt="${a.name} title screen" loading="lazy"><div><h2>${a.name}</h2><p>${a.line}</p><label class="pick"><input type="checkbox" value="${a.id}"> Tick to download</label><div class="row"><button data-a="${a.id}" ${can?'':'disabled'}>Install</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
+const ticked=()=>[...document.querySelectorAll('#games input:checked')].map(i=>GAMES.find(g=>g.id===i.value));
+$('games').onchange=()=>{const n=ticked().length;$('pickdl').disabled=!n;$('pickdl').textContent=n?'Download the '+n+' I ticked':'Download the ones I ticked'};
+$('pickdl').onclick=async()=>{const b=$('pickdl'),list=ticked(),was=b.textContent;b.disabled=true;
+ try{const z=await zipGames(list,(i,n)=>b.textContent='Getting '+(i+1)+' of '+n+'…');const u=URL.createObjectURL(z),l=document.createElement('a');l.href=u;l.download='Jay-Chugstein-Arduboy-games-for-POOM.zip';l.click();setTimeout(()=>URL.revokeObjectURL(u),60000)}
+ catch(e){alert(e instanceof Say?e.message:"Couldn't make the download. Check your internet and try again.")}
+ b.textContent=was;b.disabled=false};
 let now,busy=false;
 function state(t,m,{bar=false,help=false,again=false,close=false}={}){$('t').textContent=t;$('m').textContent=m;$('bar').style.display=bar?'':'none';$('help').hidden=!help;$('again').hidden=!again;$('close').hidden=!close;$('more').hidden=!again;$('log').textContent=LOG.join('\n')}
 async function go(){
@@ -84,7 +114,7 @@ async function go(){
   else state('That didn\'t work',e instanceof Say?e.message:'The connection dropped. Nothing is broken: your POOM still has its normal menu. Check the cable, then:',{help:!(e instanceof Say),again:true,close:true})}
  busy=false}
 const aim=()=>{const e=location.hash.length>1&&$(location.hash.slice(1));if(e&&e.classList.contains('app')){e.scrollIntoView({block:'center'});document.querySelectorAll('.app').forEach(a=>a.classList.toggle('this',a===e))}};addEventListener('hashchange',aim);addEventListener('load',aim);aim();
-$('apps').onclick=e=>{const b=e.target.closest('[data-a]');if(b){now=APPS.find(a=>a.id===b.dataset.a);go()}};
+$('apps').onclick=$('games').onclick=e=>{const b=e.target.closest('[data-a]');if(b){now=APPS.concat(GAMES).find(a=>a.id===b.dataset.a);go()}};
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(LOG.join('\n'));$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('log'))}};$('again').onclick=go;$('close').onclick=()=>$('box').close();$('box').oncancel=e=>{if(busy)e.preventDefault()};
 onbeforeunload=e=>{if(busy)e.preventDefault()};
 }</script></body></html>
