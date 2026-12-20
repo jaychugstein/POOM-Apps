@@ -36,7 +36,9 @@ void app_main(void)
     poom_sbus_start(4, 4096);
     button_module_begin();
     poom_arduboy_begin();
-    poom_led_rainbow_init();
+#ifndef APP_NO_BLINK
+    poom_led_rainbow_init();         /* blinks a light twice. Apps that ask about flashing first go without */
+#endif
     (void)poom_sbus_register_topic("poom/menu/resume");
     (void)poom_sbus_subscribe_cb("poom/menu/resume", done_, "standalone");
     APP_SHOW();
