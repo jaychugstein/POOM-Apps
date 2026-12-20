@@ -27,7 +27,7 @@ All 15 of my Arduboy games, made to play on the POOM, with its lights joining in
   <a href="https://jaychugstein.github.io/POOM-Apps/#arduboy"><img src="images/install.png" alt="Install on your POOM" width="200"></a>
 </p>
 
-**[Download all 15](https://github.com/jaychugstein/POOM-Apps/raw/main/arduboy/Jay-Chugstein-Arduboy-games-for-POOM.zip)** to keep on your SD card, or pick the ones you want on [the install page](https://jaychugstein.github.io/POOM-Apps/#arduboy).
+Put all 15 on your POOM, or just the ones you want, from **[the install page](https://jaychugstein.github.io/POOM-Apps/#arduboy)**. They go on its SD card and stay there, so you can play any of them whenever you like, no computer needed.
 
 | | | |
 | --- | --- | --- |
@@ -42,14 +42,20 @@ All 15 of my Arduboy games, made to play on the POOM, with its lights joining in
 | [![Size Matters](images/arduboy/SizeMatters.png)](https://jaychugstein.github.io/POOM-Apps/#SizeMatters) | [![The Great Zandor](images/arduboy/TheGreatZandor.png)](https://jaychugstein.github.io/POOM-Apps/#TheGreatZandor) | [![Tire Tester](images/arduboy/TireTester.png)](https://jaychugstein.github.io/POOM-Apps/#TireTester) |
 | **[Size Matters](https://github.com/jaychugstein/Size-Matters)** | **[The Great Zandor](https://github.com/jaychugstein/The-Great-Zandor)** | **[Tire Tester](https://github.com/jaychugstein/Tire-Tester)** |
 
-### Keep them on your SD card
+### Put them on your POOM
 
-1. Download **[all 15](https://github.com/jaychugstein/POOM-Apps/raw/main/arduboy/Jay-Chugstein-Arduboy-games-for-POOM.zip)**, or tick the ones you want on [the install page](https://jaychugstein.github.io/POOM-Apps/#arduboy).
-2. Unzip it onto your POOM's SD card. The games go in their own folder, `apps/Jay Chugstein`, so nothing else on the card is touched.
-3. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **Jay Chugstein** and pick a game.
-4. To go back to the POOM's menu, hold **A**, **B** and **Down** together for 2 seconds.
+1. Put an SD card in your POOM. Switch it off, plug it into your computer with its right-side port, and hold **A** while you switch it on.
+2. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/#arduboy)** in **Chrome or Edge**. Click **Put all 15 on my POOM**, or tick the ones you want, and pick **USB JTAG/serial debug unit**.
+3. Keep it plugged in while the games copy. Your POOM shows how far along it is.
 
-Your progress in each game is saved on the SD card, in `jaychugstein/saves`, so a POOM update doesn't lose it. An update can replace the game in the game slot, so just load it again from **LOAD NEW BIN**.
+### Play them any time
+
+1. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick a game.
+2. To go back to the POOM's menu, hold **A**, **B** and **Down** together for 2 seconds.
+
+Your progress in each game is saved on the SD card too, in `jaychugstein/saves`, so swapping games or updating the POOM doesn't lose it. An update can replace the game in the game slot, so just load it again from **LOAD NEW BIN**.
+
+Got an SD card reader? You can also download **[all 15 as a zip](https://github.com/jaychugstein/POOM-Apps/raw/main/arduboy/Jay-Chugstein-Arduboy-games-for-POOM.zip)** and unzip it onto the card. Either way they go in their own folder, `apps/JC Collection`, so nothing else on the card is touched.
 
 On the POOM, **A** is the outer button and **B** the inner one, and the games' screens use those names.
 
@@ -62,11 +68,11 @@ On the POOM, **A** is the outer button and **B** the inner one, and the games' s
 
 To open it again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
 
-Your POOM needs firmware 1.0.19 or newer. The game slot holds one app at a time, so come back here to swap. Your progress in each app is kept.
+Your POOM needs firmware 1.0.19 or newer. The game slot holds one app at a time, so come back here to swap apps. Your progress in each app is kept.
 
 ## Is it safe?
 
-It only writes to the POOM's game slot, and to the note that tells the POOM what to start next. Your firmware, settings and saves aren't touched. It checks that it's really talking to a POOM first, and checks the app after copying it.
+It only writes to the POOM's game slot, and to the note that tells the POOM what to start next. The Arduboy games go on the SD card, in a folder of their own. For that, a small helper app sits in the game slot while they copy, and you can load a game over it afterwards. Your firmware, settings and saves aren't touched. It checks that it's really talking to a POOM first, and checks the app after copying it.
 
 ## No computer nearby?
 

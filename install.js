@@ -1,5 +1,6 @@
 /* Puts one app into the POOM's game slot over USB. By Jay Chugstein. SPDX-License-Identifier: MIT
-   It only ever writes to the game slot, and to the note that says what to start next. The POOM's own firmware
+   It only ever writes to the game slot, and to the note that says what to start next. (The Arduboy games can also go
+   on the SD card: see the end.) The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 const APPS=[
  {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'1.1',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
@@ -7,23 +8,23 @@ const APPS=[
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.7',line:'Creatures made from the wireless signals around you.'},
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'}];
-/* Jay Chugstein's Arduboy games, made to play on the POOM. They go in the same game slot */
+/* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
 const GAMES=[
- {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.0',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
- {id:'BibleBlaster',repo:'Billy-Grahams-Bible-Blaster',name:'Billy Graham’s Bible Blaster',v:'POOM 1.0',line:'Throw bibles at the heathens crossing the street.',img:'images/arduboy/BibleBlaster.png',file:'arduboy/BibleBlaster.bin'},
- {id:'BuckOff',repo:'Buck-Off',name:'Buck Off',v:'POOM 1.0',line:'Stay on Bucky the Bull: press the button that pops up, fast.',img:'images/arduboy/BuckOff.png',file:'arduboy/BuckOff.bin'},
- {id:'CannonFather',repo:'Cannon-Father',name:'Cannon Father',v:'POOM 1.0',line:'Fire Father out of a cannon and send him as far as he’ll go.',img:'images/arduboy/CannonFather.png',file:'arduboy/CannonFather.bin'},
- {id:'ComeOnDown',repo:'Come-On-Down',name:'Come On Down',v:'POOM 1.0',line:'A game-show chain of bonus games where you can’t lose.',img:'images/arduboy/ComeOnDown.png',file:'arduboy/ComeOnDown.bin'},
- {id:'CryptidCam',repo:'Cryptid-Cam',name:'Cryptid Cam',v:'POOM 1.0',line:'Photograph Bigfoot, Nessie and friends for Agent Sculder.',img:'images/arduboy/CryptidCam.png',file:'arduboy/CryptidCam.bin'},
- {id:'EscapeFromEarth',repo:'Escape-From-Earth',name:'Escape From Earth',v:'POOM 1.0',line:'Fly Glorb’s saucer through one long course and into the mothership.',img:'images/arduboy/EscapeFromEarth.png',file:'arduboy/EscapeFromEarth.bin'},
- {id:'MinecartMayhem',repo:'Minecart-Mayhem',name:'Minecart Mayhem',v:'POOM 1.0',line:'Race your cart down through the mine and jump the gaps.',img:'images/arduboy/MinecartMayhem.png',file:'arduboy/MinecartMayhem.bin'},
- {id:'PastFuture',repo:'Past-Future',name:'Past Future',v:'POOM 1.0',line:'Tell the Oracle your birthday and he reads your life back to you.',img:'images/arduboy/PastFuture.png',file:'arduboy/PastFuture.bin'},
- {id:'PocketPanfish',repo:'Pocket-Panfish',name:'Pocket Panfish',v:'POOM 1.0',line:'Derby night with Loony Larry: catch one of each kind of fish.',img:'images/arduboy/PocketPanfish.png',file:'arduboy/PocketPanfish.bin'},
- {id:'PocketRocket',repo:'Pocket-Rocket',name:'Pocket Rocket',v:'POOM 1.0',line:'Land a tiny rocket gently on its pad, 100 levels around the world.',img:'images/arduboy/PocketRocket.png',file:'arduboy/PocketRocket.bin'},
- {id:'PuckTheDuck',repo:'Puck-The-Duck',name:'Puck the Duck',v:'POOM 1.0',line:'Drop Puck down a tall game-show board into a prize slot.',img:'images/arduboy/PuckTheDuck.png',file:'arduboy/PuckTheDuck.bin'},
- {id:'SizeMatters',repo:'Size-Matters',name:'Size Matters',v:'POOM 1.0',line:'Which is bigger? Judge things by their pixels, and cut them in half.',img:'images/arduboy/SizeMatters.png',file:'arduboy/SizeMatters.bin'},
- {id:'TheGreatZandor',repo:'The-Great-Zandor',name:'The Great Zandor',v:'POOM 1.0',line:'Pick a thing you can see. Zandor guesses it in 21 questions.',img:'images/arduboy/TheGreatZandor.png',file:'arduboy/TheGreatZandor.bin'},
- {id:'TireTester',repo:'Tire-Tester',name:'Tire Tester',v:'POOM 1.0',line:'Rev a tire, hit the ramp and see how far it flies.',img:'images/arduboy/TireTester.png',file:'arduboy/TireTester.bin'}];
+ {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.1',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
+ {id:'BibleBlaster',repo:'Billy-Grahams-Bible-Blaster',name:'Billy Graham’s Bible Blaster',v:'POOM 1.1',line:'Throw bibles at the heathens crossing the street.',img:'images/arduboy/BibleBlaster.png',file:'arduboy/BibleBlaster.bin'},
+ {id:'BuckOff',repo:'Buck-Off',name:'Buck Off',v:'POOM 1.1',line:'Stay on Bucky the Bull: press the button that pops up, fast.',img:'images/arduboy/BuckOff.png',file:'arduboy/BuckOff.bin'},
+ {id:'CannonFather',repo:'Cannon-Father',name:'Cannon Father',v:'POOM 1.1',line:'Fire Father out of a cannon and send him as far as he’ll go.',img:'images/arduboy/CannonFather.png',file:'arduboy/CannonFather.bin'},
+ {id:'ComeOnDown',repo:'Come-On-Down',name:'Come On Down',v:'POOM 1.1',line:'A game-show chain of bonus games where you can’t lose.',img:'images/arduboy/ComeOnDown.png',file:'arduboy/ComeOnDown.bin'},
+ {id:'CryptidCam',repo:'Cryptid-Cam',name:'Cryptid Cam',v:'POOM 1.1',line:'Photograph Bigfoot, Nessie and friends for Agent Sculder.',img:'images/arduboy/CryptidCam.png',file:'arduboy/CryptidCam.bin'},
+ {id:'EscapeFromEarth',repo:'Escape-From-Earth',name:'Escape From Earth',v:'POOM 1.1',line:'Fly Glorb’s saucer through one long course and into the mothership.',img:'images/arduboy/EscapeFromEarth.png',file:'arduboy/EscapeFromEarth.bin'},
+ {id:'MinecartMayhem',repo:'Minecart-Mayhem',name:'Minecart Mayhem',v:'POOM 1.1',line:'Race your cart down through the mine and jump the gaps.',img:'images/arduboy/MinecartMayhem.png',file:'arduboy/MinecartMayhem.bin'},
+ {id:'PastFuture',repo:'Past-Future',name:'Past Future',v:'POOM 1.1',line:'Tell the Oracle your birthday and he reads your life back to you.',img:'images/arduboy/PastFuture.png',file:'arduboy/PastFuture.bin'},
+ {id:'PocketPanfish',repo:'Pocket-Panfish',name:'Pocket Panfish',v:'POOM 1.1',line:'Derby night with Loony Larry: catch one of each kind of fish.',img:'images/arduboy/PocketPanfish.png',file:'arduboy/PocketPanfish.bin'},
+ {id:'PocketRocket',repo:'Pocket-Rocket',name:'Pocket Rocket',v:'POOM 1.1',line:'Land a tiny rocket gently on its pad, 100 levels around the world.',img:'images/arduboy/PocketRocket.png',file:'arduboy/PocketRocket.bin'},
+ {id:'PuckTheDuck',repo:'Puck-The-Duck',name:'Puck the Duck',v:'POOM 1.1',line:'Drop Puck down a tall game-show board into a prize slot.',img:'images/arduboy/PuckTheDuck.png',file:'arduboy/PuckTheDuck.bin'},
+ {id:'SizeMatters',repo:'Size-Matters',name:'Size Matters',v:'POOM 1.1',line:'Which is bigger? Judge things by their pixels, and cut them in half.',img:'images/arduboy/SizeMatters.png',file:'arduboy/SizeMatters.bin'},
+ {id:'TheGreatZandor',repo:'The-Great-Zandor',name:'The Great Zandor',v:'POOM 1.1',line:'Pick a thing you can see. Zandor guesses it in 21 questions.',img:'images/arduboy/TheGreatZandor.png',file:'arduboy/TheGreatZandor.bin'},
+ {id:'TireTester',repo:'Tire-Tester',name:'Tire Tester',v:'POOM 1.1',line:'Rev a tire, hit the ramp and see how far it flies.',img:'images/arduboy/TireTester.png',file:'arduboy/TireTester.bin'}];
 const MAP_AT=0x8000;
 class Say extends Error{}
 
@@ -80,8 +81,7 @@ async function install(app,port,show,F=window.POOMFLASH){
  LOG.length=0;log(app.id+' '+app.v+' | '+navigator.userAgent);
  show('Getting '+app.name+'…',0);
  let bin;
- if(window.POOMAPPS&&window.POOMAPPS[app.id])bin=Uint8Array.from(atob(window.POOMAPPS[app.id]),c=>c.charCodeAt(0));
- else{const r=await fetch(app.file||'apps/'+app.id+'.bin',{cache:'no-cache'});if(!r.ok)throw new Say("Couldn't download the app. Check your internet and try again.");bin=new Uint8Array(await r.arrayBuffer())}
+ bin=await getBin(app);
  show('Saying hello to your POOM…',.02);
  const {poom,shut}=await hello(port,F,show);
  try{
@@ -103,27 +103,113 @@ async function install(app,port,show,F=window.POOMFLASH){
   await put(slot.at,bin,.06,.95,'Installing '+app.name+'…');
   await put(notes.at,gameNote(),.96,.98,'Nearly there…');
   log('Installed. Restarting it');
-  /* a real restart: the library's own one doesn't do it over this kind of USB */
-  try{await within(2500,'restarting',(async()=>{await port.setSignals({dataTerminalReady:false,requestToSend:true});await wait(200);await port.setSignals({dataTerminalReady:false,requestToSend:false});await wait(200)})())}catch(e){log(e.message)}
+  /* a real restart. A POOM that was switched on holding A stays in its listening mode through an ordinary restart, so
+     set the chip's own watchdog off instead: a fraction of a second later it restarts everything, as switching off and on does */
+  let dog=false;
+  try{await within(2500,'the watchdog',(async()=>{const W=0x600B1C00;await poom.writeReg(W+0x18,0x50D83AA1);await poom.writeReg(W+4,20000);await poom.writeReg(W,0xD0000102);await poom.writeReg(W+0x18,0)})());dog=true;log('Watchdog set')}catch(e){log('Watchdog: '+e.message)}
+  if(dog)await wait(600);      /* and leave it alone now: a second restart would send it on to its menu */
+  else try{await within(2500,'restarting',(async()=>{await port.setSignals({dataTerminalReady:false,requestToSend:true});await wait(200);await port.setSignals({dataTerminalReady:false,requestToSend:false});await wait(200)})())}catch(e){log(e.message)}
   show('done',1);
  }catch(e){log('Failed: '+e.message);throw e}
  finally{await shut()}
 }
 
-/* a zip of the picked games, laid out for the SD card: apps/Jay Chugstein/<game>.bin (stored, not squeezed: they barely shrink) */
-async function zipGames(list,show){
- const enc=new TextEncoder(),parts=[],dir=[];let at=0;
- const le=(n,b)=>{const a=new Uint8Array(b);for(let i=0;i<b;i++)a[i]=n>>>(8*i)&255;return a};
- for(const[i,g]of list.entries()){
-  show&&show(i,list.length);
-  const r=await fetch(g.file,{cache:'no-cache'});if(!r.ok)throw new Say("Couldn't download "+g.name+". Check your internet and try again.");
-  const data=new Uint8Array(await r.arrayBuffer()),name=enc.encode(SD_DIR+g.id+'.bin'),crc=crc32(data,0);
-  const head=[le(0x04034b50,4),le(20,2),le(0x800,2),le(0,2),le(0,4),le(crc,4),le(data.length,4),le(data.length,4),le(name.length,2),le(0,2),name];
-  dir.push([le(0x02014b50,4),le(20,2),le(20,2),le(0x800,2),le(0,2),le(0,4),le(crc,4),le(data.length,4),le(data.length,4),le(name.length,2),le(0,2),le(0,2),le(0,2),le(0,2),le(0,4),le(at,4),name]);
-  for(const h of head){parts.push(h);at+=h.length}parts.push(data);at+=data.length;
- }
- const start=at;let size=0;for(const d of dir)for(const h of d){parts.push(h);size+=h.length}
- parts.push(le(0x06054b50,4),le(0,2),le(0,2),le(dir.length,2),le(dir.length,2),le(size,4),le(start,4),le(0,2));
- return new Blob(parts,{type:'application/zip'});
+/* ---- putting the Arduboy games on the POOM's SD card, over the cable ----
+   The POOM only lets a computer write to its game slot. So this puts a small helper app there first. The POOM starts
+   it, the page sends it the games, and it saves them to the SD card, where they stay. (build/arduboy-games-source.zip
+   has the helper's code, and jcsd.h in there explains how the two talk) */
+const HELPER={id:'SdLoader',name:'the SD card helper',v:'1.1',file:'arduboy/SdLoader.bin'};
+const SD_FOLDER='JC Collection',PIECE=16384;
+async function getBin(app){
+ if(window.POOMAPPS&&window.POOMAPPS[app.id])return Uint8Array.from(atob(window.POOMAPPS[app.id]),c=>c.charCodeAt(0));
+ const r=await fetch(app.file||'apps/'+app.id+'.bin',{cache:'no-cache'});if(!r.ok)throw new Say("Couldn't download "+app.name+". Check your internet and try again.");
+ return new Uint8Array(await r.arrayBuffer());
 }
-const SD_DIR='apps/Jay Chugstein/';
+const le=(n,b)=>Uint8Array.from({length:b},(_,i)=>Math.floor(n/2**(8*i))&255);
+const join=(...p)=>{const a=new Uint8Array(p.reduce((n,x)=>n+x.length,0));let at=0;for(const x of p){a.set(x,at);at+=x.length}return a};
+/* one message: J C, what it is, how long, the bytes, and a check number */
+const frame=(type,data=new Uint8Array(0))=>join(new Uint8Array([74,67,type.charCodeAt(0)]),le(data.length,4),data,le(crc32(data,0),4));
+
+/* an open line to the helper: ask() sends one message and waits for the one line it answers with */
+class Talk{
+ constructor(port){this.port=port;this.text='';this.lines=[];this.wake=()=>{}}
+ async open(){
+  await within(5000,'opening the port',this.port.open({baudRate:115200,bufferSize:65536}));
+  this.reader=this.port.readable.getReader();this.writer=this.port.writable.getWriter();this.dead=null;
+  (async()=>{const d=new TextDecoder();try{for(;;){const{value,done}=await this.reader.read();if(done)break;
+    this.text+=d.decode(value,{stream:true});let i;while((i=this.text.indexOf('\n'))>=0){const l=this.text.slice(0,i).trim();this.text=this.text.slice(i+1);if(/^(OK|ERR|JCSD)/.test(l)&&this.lines.length<50)this.lines.push(l);this.wake()}
+    if(this.text.length>4096)this.text=''}
+   this.dead=new Error('The line closed')}catch(e){this.dead=e}this.wake()})();
+ }
+ /* the next answer. "READY" lines are the helper talking to itself while it waits */
+ async line(ms,ok=l=>!l.startsWith('JCSD READY')){
+  const end=Date.now()+ms;
+  for(;;){
+   while(this.lines.length){const l=this.lines.shift();if(ok(l))return l}
+   if(this.dead)throw this.dead;
+   const left=end-Date.now();if(left<=0)throw new Error('No answer after '+ms/1000+' s');
+   await Promise.race([new Promise(r=>this.wake=r),wait(left)]);
+  }
+ }
+ async ask(type,data,ms=8000){
+  this.lines.length=0;await within(ms,'sending '+type,this.writer.write(frame(type,data)));return this.line(ms);
+ }
+ async close(){
+  try{await within(1000,'closing',this.reader.cancel())}catch(e){}try{this.reader.releaseLock()}catch(e){}
+  try{this.writer.releaseLock()}catch(e){}
+  if(!this.dead)try{await within(800,'letting go',(async()=>{await this.port.setSignals({requestToSend:false});await this.port.setSignals({dataTerminalReady:false})})())}catch(e){}      /* in this order, letting go of the line doesn't restart the POOM */
+  try{await within(1500,'closing the port',this.port.close())}catch(e){log(e.message)}
+ }
+}
+/* waits for the POOM to start the helper. It drops off the computer for a moment when it restarts, and can come back as
+   a new device, so keep looking. Found by hand (the page's Find my POOM button) goes in EXTRA */
+const EXTRA=[];
+async function findHelper(port,ms){
+ const end=Date.now()+ms;
+ while(Date.now()<end){
+  const list=[...EXTRA];try{for(const p of await navigator.serial.getPorts())if(!list.includes(p)&&p.getInfo().usbVendorId===0x303A)list.push(p)}catch(e){log(e.message)}
+  if(!list.includes(port))list.push(port);
+  for(const p of list){
+   const t=new Talk(p);
+   try{await t.open();const until=Math.min(end,Date.now()+5000);
+    while(Date.now()<until){try{const l=await t.ask('H',undefined,1200);if(l.startsWith('JCSD ')){log('The helper answered: '+l);return t}}catch(e){if(t.dead)throw e}}
+   }catch(e){log('Looking for the helper: '+e.message)}
+   await t.close();
+  }
+  await wait(500);
+ }
+ const x=new Say('helper');x.helper=true;throw x;
+}
+const WHY={'no card':"The POOM can't open its SD card. Check there's one in it, pushed in all the way, then try again.",'no SD card':"The POOM can't find an SD card. Check there's one in it, pushed in all the way, then try again.",'card full':'The SD card is full. Make some room on it and try again.'};
+async function sendFile(t,game,data,i,n,moved){
+ const name=new TextEncoder().encode(SD_FOLDER+'/'+game.id+'.bin'),good=async job=>{const l=await job;if(l!=='OK')throw new Error(l)};
+ await good(t.ask('B',join(le(i+1,2),le(n,2),le(data.length,4),le(crc32(data,0),4),name),15000));
+ for(let at=0;at<data.length;at+=PIECE){await good(t.ask('D',data.subarray(at,at+PIECE),15000));moved(Math.min(data.length,at+PIECE))}
+ await good(t.ask('E',undefined,20000));
+}
+/* helperIn: the helper's already in the game slot from last time, so just look for it */
+async function sendGames(list,port,show,helperIn,F=window.POOMFLASH){
+ const bins=[];let all=0,sent=0;
+ for(const[i,g]of list.entries()){show('Getting the games: '+(i+1)+' of '+list.length+'…',.08*i/list.length);const b=await getBin(g);if(b[0]!==0xE9||b[12]!==23)throw new Say(g.name+" didn't download properly. Refresh this page and try again.");bins.push(b);all+=b.length}
+ let t=null;
+ EXTRA.length=0;
+ if(helperIn){LOG.length=0;show('Looking for your POOM…',.1);try{t=await findHelper(port,9000)}catch(e){log('Not there, so start again')}}
+ if(!t){await install(HELPER,port,(w,k)=>{if(w!=='done')show(w,.08+k*.1)},F);sendGames.helperIn=true;show('Starting the helper on your POOM…',.18);sendGames.waiting&&sendGames.waiting(true);await wait(2500);try{t=await findHelper(port,240000)}finally{sendGames.waiting&&sendGames.waiting(false)}}
+ try{
+  for(const[i,g]of list.entries()){
+   let tries=0;
+   for(;;){
+    try{await sendFile(t,g,bins[i],i,list.length,n=>show('Copying '+g.name+' ('+(i+1)+' of '+list.length+')…',.2+.79*(sent+n)/all));break}
+    catch(e){
+     const why=WHY[e.message.replace(/^ERR /,'')];log(g.id+': '+e.message);if(why)throw new Say(why);
+     if(++tries>3)throw e;
+     if(t.dead||/No answer/.test(e.message)){await t.close();t=await findHelper(port,30000)}else await wait(300);
+    }
+   }
+   sent+=bins[i].length;log('Copied '+g.id);
+  }
+  show('Finishing up…',.995);
+  try{await t.ask('F');await wait(3000)}catch(e){log(e.message)}      /* the helper needs a moment to hand back to the menu */
+  sendGames.helperIn=false;show('done',1);
+ }finally{await t.close()}
+}
