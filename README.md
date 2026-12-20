@@ -1,6 +1,12 @@
 # Jay Chugstein's POOM apps
 
-[![Install on your POOM](images/install.png)](https://jaychugstein.github.io/POOM-Apps/)
+<p align="center">
+  <img src="images/header.png" alt="Jay Chugstein's POOM apps">
+</p>
+
+<p align="center">
+  <a href="https://jaychugstein.github.io/POOM-Apps/"><img src="images/install.png" alt="Install on your POOM" width="200"></a>
+</p>
 
 Plug in your [POOM](https://github.com/The-POOM/the_poom), pick an app, click **Install**. No downloads and no SD card.
 
