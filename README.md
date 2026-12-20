@@ -51,7 +51,7 @@ Put all 15 on your POOM, or just the ones you want, from **[the install page](ht
 ### Play them any time
 
 1. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick a game.
-2. To go back to the POOM's menu, hold **A**, **B** and **Down** together for 2 seconds.
+2. To go back to the POOM's menu, hold **Left**, **A** and **B** together for 2 seconds. Your progress is saved first.
 
 Your progress in each game is saved on the SD card too, in `jaychugstein/saves`, so swapping games or updating the POOM doesn't lose it. An update can replace the game in the game slot, so just load it again from **LOAD NEW BIN**.
 
