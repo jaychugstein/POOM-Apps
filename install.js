@@ -2,7 +2,7 @@
    It only ever writes to the game slot, and to the note that says what to start next. The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 const APPS=[
- {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'1.0',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
+ {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'1.1',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
  {id:'MagicPoom',repo:'MAGIC-POOM',name:'MAGIC POOM',v:'0.6',line:'Ask it a question, then shake it. It already knows.'},
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.6',line:'Creatures made from the wireless signals around you.'},
