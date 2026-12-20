@@ -8,7 +8,7 @@
   <a href="https://jaychugstein.github.io/POOM-Apps/"><img src="images/install.png" alt="Install on your POOM" width="200"></a>
 </p>
 
-Plug in your [POOM](https://github.com/The-POOM/the_poom), pick an app, click **Install**. No downloads and no SD card.
+Plug in your [POOM](https://github.com/The-POOM/the_poom), pick an app, click **Install**. The apps need no downloads and no SD card. My 15 Arduboy games are further down, and those go on your SD card.
 
 | | |
 | --- | --- |
