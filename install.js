@@ -10,21 +10,21 @@ const APPS=[
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'}];
 /* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
 const GAMES=[
- {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.1',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
- {id:'BibleBlaster',repo:'Billy-Grahams-Bible-Blaster',name:'Billy Graham’s Bible Blaster',v:'POOM 1.1',line:'Throw bibles at the heathens crossing the street.',img:'images/arduboy/BibleBlaster.png',file:'arduboy/BibleBlaster.bin'},
- {id:'BuckOff',repo:'Buck-Off',name:'Buck Off',v:'POOM 1.1',line:'Stay on Bucky the Bull: press the button that pops up, fast.',img:'images/arduboy/BuckOff.png',file:'arduboy/BuckOff.bin'},
- {id:'CannonFather',repo:'Cannon-Father',name:'Cannon Father',v:'POOM 1.1',line:'Fire Father out of a cannon and send him as far as he’ll go.',img:'images/arduboy/CannonFather.png',file:'arduboy/CannonFather.bin'},
- {id:'ComeOnDown',repo:'Come-On-Down',name:'Come On Down',v:'POOM 1.1',line:'A game-show chain of bonus games where you can’t lose.',img:'images/arduboy/ComeOnDown.png',file:'arduboy/ComeOnDown.bin'},
- {id:'CryptidCam',repo:'Cryptid-Cam',name:'Cryptid Cam',v:'POOM 1.1',line:'Photograph Bigfoot, Nessie and friends for Agent Sculder.',img:'images/arduboy/CryptidCam.png',file:'arduboy/CryptidCam.bin'},
- {id:'EscapeFromEarth',repo:'Escape-From-Earth',name:'Escape From Earth',v:'POOM 1.1',line:'Fly Glorb’s saucer through one long course and into the mothership.',img:'images/arduboy/EscapeFromEarth.png',file:'arduboy/EscapeFromEarth.bin'},
- {id:'MinecartMayhem',repo:'Minecart-Mayhem',name:'Minecart Mayhem',v:'POOM 1.1',line:'Race your cart down through the mine and jump the gaps.',img:'images/arduboy/MinecartMayhem.png',file:'arduboy/MinecartMayhem.bin'},
- {id:'PastFuture',repo:'Past-Future',name:'Past Future',v:'POOM 1.1',line:'Tell the Oracle your birthday and he reads your life back to you.',img:'images/arduboy/PastFuture.png',file:'arduboy/PastFuture.bin'},
- {id:'PocketPanfish',repo:'Pocket-Panfish',name:'Pocket Panfish',v:'POOM 1.1',line:'Derby night with Loony Larry: catch one of each kind of fish.',img:'images/arduboy/PocketPanfish.png',file:'arduboy/PocketPanfish.bin'},
- {id:'PocketRocket',repo:'Pocket-Rocket',name:'Pocket Rocket',v:'POOM 1.1',line:'Land a tiny rocket gently on its pad, 100 levels around the world.',img:'images/arduboy/PocketRocket.png',file:'arduboy/PocketRocket.bin'},
- {id:'PuckTheDuck',repo:'Puck-The-Duck',name:'Puck the Duck',v:'POOM 1.1',line:'Drop Puck down a tall game-show board into a prize slot.',img:'images/arduboy/PuckTheDuck.png',file:'arduboy/PuckTheDuck.bin'},
- {id:'SizeMatters',repo:'Size-Matters',name:'Size Matters',v:'POOM 1.1',line:'Which is bigger? Judge things by their pixels, and cut them in half.',img:'images/arduboy/SizeMatters.png',file:'arduboy/SizeMatters.bin'},
- {id:'TheGreatZandor',repo:'The-Great-Zandor',name:'The Great Zandor',v:'POOM 1.1',line:'Pick a thing you can see. Zandor guesses it in 21 questions.',img:'images/arduboy/TheGreatZandor.png',file:'arduboy/TheGreatZandor.bin'},
- {id:'TireTester',repo:'Tire-Tester',name:'Tire Tester',v:'POOM 1.1',line:'Rev a tire, hit the ramp and see how far it flies.',img:'images/arduboy/TireTester.png',file:'arduboy/TireTester.bin'}];
+ {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.2',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
+ {id:'BibleBlaster',repo:'Billy-Grahams-Bible-Blaster',name:'Billy Graham’s Bible Blaster',v:'POOM 1.2',line:'Throw bibles at the heathens crossing the street.',img:'images/arduboy/BibleBlaster.png',file:'arduboy/BibleBlaster.bin'},
+ {id:'BuckOff',repo:'Buck-Off',name:'Buck Off',v:'POOM 1.2',line:'Stay on Bucky the Bull: press the button that pops up, fast.',img:'images/arduboy/BuckOff.png',file:'arduboy/BuckOff.bin'},
+ {id:'CannonFather',repo:'Cannon-Father',name:'Cannon Father',v:'POOM 1.2',line:'Fire Father out of a cannon and send him as far as he’ll go.',img:'images/arduboy/CannonFather.png',file:'arduboy/CannonFather.bin'},
+ {id:'ComeOnDown',repo:'Come-On-Down',name:'Come On Down',v:'POOM 1.2',line:'A game-show chain of bonus games where you can’t lose.',img:'images/arduboy/ComeOnDown.png',file:'arduboy/ComeOnDown.bin'},
+ {id:'CryptidCam',repo:'Cryptid-Cam',name:'Cryptid Cam',v:'POOM 1.2',line:'Photograph Bigfoot, Nessie and friends for Agent Sculder.',img:'images/arduboy/CryptidCam.png',file:'arduboy/CryptidCam.bin'},
+ {id:'EscapeFromEarth',repo:'Escape-From-Earth',name:'Escape From Earth',v:'POOM 1.2',line:'Fly Glorb’s saucer through one long course and into the mothership.',img:'images/arduboy/EscapeFromEarth.png',file:'arduboy/EscapeFromEarth.bin'},
+ {id:'MinecartMayhem',repo:'Minecart-Mayhem',name:'Minecart Mayhem',v:'POOM 1.2',line:'Race your cart down through the mine and jump the gaps.',img:'images/arduboy/MinecartMayhem.png',file:'arduboy/MinecartMayhem.bin'},
+ {id:'PastFuture',repo:'Past-Future',name:'Past Future',v:'POOM 1.2',line:'Tell the Oracle your birthday and he reads your life back to you.',img:'images/arduboy/PastFuture.png',file:'arduboy/PastFuture.bin'},
+ {id:'PocketPanfish',repo:'Pocket-Panfish',name:'Pocket Panfish',v:'POOM 1.2',line:'Derby night with Loony Larry: catch one of each kind of fish.',img:'images/arduboy/PocketPanfish.png',file:'arduboy/PocketPanfish.bin'},
+ {id:'PocketRocket',repo:'Pocket-Rocket',name:'Pocket Rocket',v:'POOM 1.2',line:'Land a tiny rocket gently on its pad, 100 levels around the world.',img:'images/arduboy/PocketRocket.png',file:'arduboy/PocketRocket.bin'},
+ {id:'PuckTheDuck',repo:'Puck-The-Duck',name:'Puck the Duck',v:'POOM 1.2',line:'Drop Puck down a tall game-show board into a prize slot.',img:'images/arduboy/PuckTheDuck.png',file:'arduboy/PuckTheDuck.bin'},
+ {id:'SizeMatters',repo:'Size-Matters',name:'Size Matters',v:'POOM 1.2',line:'Which is bigger? Judge things by their pixels, and cut them in half.',img:'images/arduboy/SizeMatters.png',file:'arduboy/SizeMatters.bin'},
+ {id:'TheGreatZandor',repo:'The-Great-Zandor',name:'The Great Zandor',v:'POOM 1.2',line:'Pick a thing you can see. Zandor guesses it in 21 questions.',img:'images/arduboy/TheGreatZandor.png',file:'arduboy/TheGreatZandor.bin'},
+ {id:'TireTester',repo:'Tire-Tester',name:'Tire Tester',v:'POOM 1.2',line:'Rev a tire, hit the ramp and see how far it flies.',img:'images/arduboy/TireTester.png',file:'arduboy/TireTester.bin'}];
 const MAP_AT=0x8000;
 class Say extends Error{}
 
