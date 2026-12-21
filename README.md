@@ -51,7 +51,7 @@ Put all 15 on your POOM, or just the ones you want, from **[the install page](ht
 ### Play them any time
 
 1. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick a game.
-2. To go back to the POOM's menu, hold **Left**, **A** and **B** together for 2 seconds. Your progress is saved first.
+2. To leave a game, hold **Left**, **A** and **B** together for 2 seconds. Your progress is saved first, and with POOM firmware 1.0.20 or newer you land back in **THE GAMER**.
 
 Your progress in each game is saved on the SD card too, in `jaychugstein/saves`, so swapping games or updating the POOM doesn't lose it. An update can replace the game in the game slot, so just load it again from **LOAD NEW BIN**.
 
@@ -67,6 +67,8 @@ On the POOM, **A** is the outer button and **B** the inner one, and the games' s
 4. Switch the POOM off and on. Your app starts.
 
 To open it again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
+
+**Keep them all on your SD card.** The game slot holds just one app at a time, so click **Put it on my SD card** on [the install page](https://jaychugstein.github.io/POOM-Apps/) to keep an app for good. It goes in the **JC Collection** folder on your SD card (`apps/JC Collection`), with my Arduboy games. Add as many apps as you like, one after another: each gets a place of its own, and nothing already on the card is replaced. To play any of them: **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
 
 Your POOM needs firmware 1.0.19 or newer. The game slot holds one app at a time, so come back here to swap apps. Your progress in each app is kept.
 
