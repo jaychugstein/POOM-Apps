@@ -10,7 +10,7 @@ const APPS=[
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'}];
 /* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
 const GAMES=[
- {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.2',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
+ {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.2.1',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
  {id:'BibleBlaster',repo:'Billy-Grahams-Bible-Blaster',name:'Billy Graham’s Bible Blaster',v:'POOM 1.2',line:'Throw bibles at the heathens crossing the street.',img:'images/arduboy/BibleBlaster.png',file:'arduboy/BibleBlaster.bin'},
  {id:'BuckOff',repo:'Buck-Off',name:'Buck Off',v:'POOM 1.2',line:'Stay on Bucky the Bull: press the button that pops up, fast.',img:'images/arduboy/BuckOff.png',file:'arduboy/BuckOff.bin'},
  {id:'CannonFather',repo:'Cannon-Father',name:'Cannon Father',v:'POOM 1.2',line:'Fire Father out of a cannon and send him as far as he’ll go.',img:'images/arduboy/CannonFather.png',file:'arduboy/CannonFather.bin'},
