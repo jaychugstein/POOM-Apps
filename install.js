@@ -119,7 +119,7 @@ async function install(app,port,show,F=window.POOMFLASH){
    The POOM only lets a computer write to its game slot. So this puts a small helper app there first. The POOM starts
    it, the page sends it the games, and it saves them to the SD card, where they stay. (build/arduboy-games-source.zip
    has the helper's code, and jcsd.h in there explains how the two talk) */
-const HELPER={id:'SdLoader',name:'the SD card helper',v:'1.1',file:'arduboy/SdLoader.bin'};
+const HELPER={id:'SdLoader',name:'the SD card helper',v:'1.2',file:'arduboy/SdLoader.bin'};
 const SD_FOLDER='JC Collection',PIECE=16384;
 async function getBin(app){
  if(window.POOMAPPS&&window.POOMAPPS[app.id])return Uint8Array.from(atob(window.POOMAPPS[app.id]),c=>c.charCodeAt(0));
