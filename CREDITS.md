@@ -17,6 +17,7 @@ The apps and this installer were made by Jay Chugstein and are under the MIT lic
 | [POOM firmware](https://github.com/The-POOM/the_poom) drivers and modules | THE POOM | MIT, where marked |
 | [ESP-IDF](https://github.com/espressif/esp-idf), with FreeRTOS | Espressif Systems | [Apache-2.0](licences/esp-idf.txt) (FreeRTOS: MIT) |
 | Wi-Fi motion and observer code inside the POOM firmware, in BEACON Buddies and PolterPoom | adapted by THE POOM from [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | [MIT](licences/esp32-marauder.txt) |
+| [cJSON](https://github.com/DaveGamble/cJSON), in Lucky Little Lottery | Dave Gamble and cJSON contributors | [MIT](licences/cjson.txt) |
 
 ## In the Arduboy games
 

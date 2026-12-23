@@ -16,8 +16,8 @@ Plug in your [POOM](https://github.com/The-POOM/the_poom), pick an app, click **
 | **[I'M LOSING MY MARBLES](https://github.com/jaychugstein/IM-LOSING-MY-MARBLES)** Tilt the board, roll the marble home, and stay out of the holes. | **[MAGIC POOM BALL](https://github.com/jaychugstein/MAGIC-POOM-BALL)** Ask it a question, then shake it. It already knows. |
 | [![POOM BOX](images/POOM-BOX.png)](https://jaychugstein.github.io/POOM-Apps/#PoomBox) | [![BEACON Buddies](images/BEACON-Buddies.png)](https://jaychugstein.github.io/POOM-Apps/#BeaconBuddies) |
 | **[POOM BOX](https://github.com/jaychugstein/POOM-BOX)** A party buddy who feels the bass and dances to it. | **[BEACON Buddies](https://github.com/jaychugstein/BEACON-Buddies)** Creatures made from the wireless signals around you. |
-| [![PolterPoom](images/PolterPoom.png)](https://jaychugstein.github.io/POOM-Apps/#PolterPoom) | |
-| **[PolterPoom](https://github.com/jaychugstein/PolterPoom)** Leave it in a dark room and let it hunt for ghosts. | |
+| [![PolterPoom](images/PolterPoom.png)](https://jaychugstein.github.io/POOM-Apps/#PolterPoom) | [![Lucky Little Lottery](images/Lucky-Little-Lottery.png)](https://jaychugstein.github.io/POOM-Apps/#LuckyLittleLottery) |
+| **[PolterPoom](https://github.com/jaychugstein/PolterPoom)** Leave it in a dark room and let it hunt for ghosts. | **[Lucky Little Lottery](https://github.com/jaychugstein/Lucky-Little-Lottery)** A solo Bitcoin miner. Every guess is a real lottery ticket for a real block. |
 
 ## My 15 Arduboy games, on the POOM
 
