@@ -8,7 +8,7 @@ const APPS=[
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.7',line:'Creatures made from the wireless signals around you.'},
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'},
- {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.1',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'}];
+ {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.2',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'}];
 /* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
 const GAMES=[
  {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.2.1',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
