@@ -6,7 +6,7 @@ const APPS=[
  {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'2.0.1',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
  {id:'MagicPoom',repo:'MAGIC-POOM-BALL',name:'MAGIC POOM BALL',v:'0.7',img:'images/MAGIC-POOM.png',line:'Ask it a question, then shake it. It already knows.'},
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
- {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.7',line:'Creatures made from the wireless signals around you.'},
+ {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.9',line:'Creatures made from the wireless signals around you.'},
  {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'},
  {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.4',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'}];
 /* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
