@@ -18,6 +18,10 @@ The apps and this installer were made by Jay Chugstein and are under the MIT lic
 | [ESP-IDF](https://github.com/espressif/esp-idf), with FreeRTOS | Espressif Systems | [Apache-2.0](licences/esp-idf.txt) (FreeRTOS: MIT) |
 | Wi-Fi motion and observer code inside the POOM firmware, in BEACON Buddies and PolterPoom | adapted by THE POOM from [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | [MIT](licences/esp32-marauder.txt) |
 | [cJSON](https://github.com/DaveGamble/cJSON), in Lucky Little Lottery | Dave Gamble and cJSON contributors | [MIT](licences/cjson.txt) |
+| RFAL, the NFC library and ST25R3916 driver in the POOM firmware's nfcal component, in PASSPORT PIXELS | STMicroelectronics | ST's licence, stated in each file |
+| [OpenJPEG](https://github.com/uclouvain/openjpeg), the JPEG 2000 decoder in PASSPORT PIXELS | the OpenJPEG authors | [BSD-2-Clause](licences/openjpeg.txt) |
+| [stb_image](https://github.com/nothings/stb), the JPEG decoder in PASSPORT PIXELS | Sean Barrett | [MIT or public domain](licences/stb.txt) |
+| [Mbed TLS](https://github.com/Mbed-TLS/mbedtls), part of ESP-IDF, for PASSPORT PIXELS' encryption and signature check | Mbed TLS contributors | [Apache-2.0](licences/esp-idf.txt) |
 
 ## In the Arduboy games
 
