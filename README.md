@@ -72,13 +72,13 @@ On the POOM, **A** is the outer button and **B** the inner one, and the games' s
 
 To open it again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
 
-**Keep them all on your SD card.** The game slot holds just one app at a time, so click **Put it on my SD card** on [the install page](https://jaychugstein.github.io/POOM-Apps/) to keep an app for good. It goes in the **JC Collection** folder on your SD card (`apps/JC Collection`), with my Arduboy games. Add as many apps as you like, one after another: each gets a place of its own, and nothing already on the card is replaced. To play any of them: **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
+**Keep them all on your SD card.** The game slot holds just one app at a time, but your SD card can hold every one. On [the install page](https://jaychugstein.github.io/POOM-Apps/), click **Put all 9 on my SD card**, or tick just the ones you want. They go in the **JC Collection** folder on your SD card (`apps/JC Collection`), with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 9, because POOM firmware 1.0.20 and newer already has it, but you can still tick it. To play any of them: **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
 
-Your POOM needs firmware 1.0.19 or newer. The game slot holds one app at a time, so come back here to swap apps. Your progress in each app is kept.
+Your POOM needs firmware 1.0.19 or newer. Your progress in each app is kept.
 
 ## Is it safe?
 
-It only writes to the POOM's game slot, and to the note that tells the POOM what to start next. The Arduboy games go on the SD card, in a folder of their own. For that, a small helper app sits in the game slot while they copy, and you can load a game over it afterwards. Your firmware, settings and saves aren't touched. It checks that it's really talking to a POOM first, and checks the app after copying it.
+It only writes to the POOM's game slot, and to the note that tells the POOM what to start next. Anything you put on the SD card goes in a folder of its own. For that, a small helper app sits in the game slot while they copy, and you can load a game over it afterwards. Your firmware, settings and saves aren't touched. It checks that it's really talking to a POOM first, and checks the app after copying it.
 
 ## No computer nearby?
 

@@ -2,6 +2,7 @@
    It only ever writes to the game slot, and to the note that says what to start next. (The Arduboy games can also go
    on the SD card: see the end.) The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
+/* builtIn: newer POOM firmware already has it, so the "put them all on my SD card" button leaves it out */
 const APPS=[
  {id:'SuperHamsterBallJr',repo:'SUPER-HAMSTER-BALL-JR',name:'SUPER HAMSTER BALL JR',v:'1.0',line:'A hamster in a ball, in real 3D. Tilt your POOM to tip the whole world and roll him to the goal. Twenty levels, a stunt park, a bowling alley, and one very hungry Mr. Cheeks.'},
  {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.0',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids.'},
@@ -11,7 +12,7 @@ const APPS=[
  {id:'MagicPoom',repo:'MAGIC-POOM-BALL',name:'MAGIC POOM BALL',v:'0.7',img:'images/MAGIC-POOM.png',line:'Ask it a question, then shake it. It already knows.'},
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.9',line:'Creatures made from the wireless signals around you.'},
- {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.'},
+ {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.',builtIn:true},
  {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.4',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'}];
 /* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
 const GAMES=[
@@ -195,7 +196,7 @@ async function sendFile(t,game,data,i,n,moved){
 /* helperIn: the helper's already in the game slot from last time, so just look for it */
 async function sendGames(list,port,show,helperIn,F=window.POOMFLASH){
  const bins=[];let all=0,sent=0;
- for(const[i,g]of list.entries()){show('Getting the games: '+(i+1)+' of '+list.length+'…',.08*i/list.length);const b=await getBin(g);if(b[0]!==0xE9||b[12]!==23)throw new Say(g.name+" didn't download properly. Refresh this page and try again.");bins.push(b);all+=b.length}
+ for(const[i,g]of list.entries()){show('Downloading: '+(i+1)+' of '+list.length+'…',.08*i/list.length);const b=await getBin(g);if(b[0]!==0xE9||b[12]!==23)throw new Say(g.name+" didn't download properly. Refresh this page and try again.");bins.push(b);all+=b.length}
  let t=null;
  EXTRA.length=0;
  if(helperIn){LOG.length=0;show('Looking for your POOM…',.1);try{t=await findHelper(port,9000)}catch(e){log('Not there, so start again')}}

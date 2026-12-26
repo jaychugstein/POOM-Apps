@@ -54,6 +54,10 @@ label.pick{display:flex;gap:8px;align-items:center;color:#c6cbd4;font-size:15px;
 #arduboy .alt{color:#b4bac4;margin-bottom:26px}
 .btn:disabled{background:#3a3f47;color:#9aa1ac}
 label.pick input{width:20px;height:20px;accent-color:#ffb02e}
+#apps label.pick input{accent-color:var(--hot)}
+#applist .big{margin:0 0 6px;padding:14px 0!important;background:#0b0c0f}
+#applist .big.on{position:sticky;top:0;z-index:2}
+#applist .note{color:#b4bac4;font-size:15px;margin-bottom:22px}
 @media(max-width:900px){#games{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){#apps,.steps,#games{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -66,8 +70,12 @@ label.pick input{width:20px;height:20px;accent-color:#ffb02e}
 <li><b>Click Install</b><span>Your browser asks which device. Pick the one called “USB JTAG/serial debug unit”.</span></li>
 <li><b>Play</b><span>Switch the POOM off and on, and your app starts. To play again later: THE GAMER, then GAME SLOT, then PLAY CURRENT GAME.</span></li>
 </ol>
-<p><b>Keep them all on your SD card.</b> The game slot holds just one app at a time, so click <b>Put it on my SD card</b> to keep an app for good. It goes in the <b>JC Collection</b> folder on your SD card, with my Arduboy games. Add as many apps as you like, one after another: each gets a place of its own, and nothing already on the card is replaced. To play any of them: THE GAMER, then GAME SLOT, then LOAD NEW BIN. Open JC Collection and pick one. You'll need an SD card in your POOM.</p>
-<section id="apps" aria-label="Apps"></section>
+<p><b>Keep them all on your SD card.</b> The game slot holds just one app at a time, but your SD card can hold every one. Put them all on in one go, or tick the ones you want. They go in the <b>JC Collection</b> folder with my Arduboy games, and nothing else on the card is touched. To play any of them: THE GAMER, then GAME SLOT, then LOAD NEW BIN. Open JC Collection and pick one. You'll need an SD card in your POOM.</p>
+<section id="applist" aria-label="Apps">
+<div class="row big" id="approw"><button id="allapps">Put all of them on my SD card</button><button id="pickapps" class="plain" disabled>Put the ones I ticked on my SD card</button></div>
+<p class="note">PolterPoom isn't in the first button, because POOM firmware 1.0.20 and newer already has it: THE ZEN, then POLTERPOOM. On older firmware, just tick it.</p>
+<div id="apps"></div>
+</section>
 <section id="arduboy" aria-labelledby="ah">
 <h1 id="ah">My 15 Arduboy games, on the POOM</h1>
 <p>Every one of my Arduboy games, made to play on the POOM, with its lights joining in. Put all 15 on your POOM, or just the ones you want. They stay there, so you can play any of them whenever you like, no computer needed, and your progress is saved.</p>
@@ -81,8 +89,8 @@ label.pick input{width:20px;height:20px;accent-color:#ffb02e}
 <section id="games" aria-label="Arduboy games"></section>
 </section>
 <details><summary>Questions</summary><ul>
-<li><b>Does it change my POOM?</b> It only uses the POOM's game slot. If you put the Arduboy games on your SD card, they go in a folder of their own, apps/JC Collection, and nothing else on the card is touched. Your firmware, settings and saves stay put. Leave the app, or switch off and on, and you're back at the normal menu.</li>
-<li><b>Can I have all of them?</b> Of the Arduboy games, yes: they live on your SD card. The apps at the top go in the game slot, which holds one at a time, so come back here to swap. Your progress in each is kept.</li>
+<li><b>Does it change my POOM?</b> It only uses the POOM's game slot. If you put apps or Arduboy games on your SD card, they go in a folder of their own, apps/JC Collection, and nothing else on the card is touched. Your firmware, settings and saves stay put. Leave the app, or switch off and on, and you're back at the normal menu.</li>
+<li><b>Can I have all of them?</b> Yes. Put the apps and the Arduboy games on your SD card, and pick any of them from LOAD NEW BIN, no computer needed. Install is different: it puts one app straight in the game slot, which holds one at a time. Your progress in each is kept.</li>
 <li><b>Where are my saves?</b> On the SD card, in jaychugstein/saves, one for each game. Loading another game, or updating the POOM, doesn't touch them.</li>
 <li><b>My POOM says SD CARD HELPER.</b> That's the small app that does the copying. Press A to go back to the menu. It also goes back by itself.</li>
 <li><b>Which browser?</b> Chrome, Edge or Opera, on a Windows, Mac, Linux or Chromebook computer. Safari, Firefox and phones can't talk to USB devices this way.</li>
@@ -101,22 +109,27 @@ label.pick input{width:20px;height:20px;accent-color:#ffb02e}
 <script>{
 const $=i=>document.getElementById(i),can='serial' in navigator;
 if(!can){$('no').hidden=false;$('no').innerHTML=/Android|iPhone|iPad|Mobile/.test(navigator.userAgent)?'<b>Open this page on a computer.</b> Phones can\'t do this part. You\'ll need Chrome or Edge.':'<b>Open this page in Chrome or Edge.</b> This browser can\'t talk to USB devices.'}
-$('apps').innerHTML=APPS.map(a=>`<article class="app" id="${a.id}"><img src="${a.img||'images/'+a.repo+'.png'}" alt="${a.name} title screen"><div><h2>${a.name} <small>${a.v}</small></h2><p>${a.line}</p><div class="row"><button data-a="${a.id}" ${can?'':'disabled'}>Install</button><button class="plain" data-s="${a.id}" ${can?'':'disabled'}>Put it on my SD card</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
+$('apps').innerHTML=APPS.map(a=>`<article class="app" id="${a.id}"><img src="${a.img||'images/'+a.repo+'.png'}" alt="${a.name} title screen"><div><h2>${a.name} <small>${a.v}</small></h2><p>${a.line}</p><label class="pick"><input type="checkbox" value="${a.id}"> Pick this one for my SD card</label><div class="row"><button data-a="${a.id}" ${can?'':'disabled'}>Install</button><button class="plain" data-s="${a.id}" ${can?'':'disabled'}>Put it on my SD card</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
 $('games').innerHTML=GAMES.map(a=>`<article class="app" id="${a.id}"><img src="${a.img}" alt="${a.name} title screen" loading="lazy"><div><h2>${a.name}</h2><p>${a.line}</p><label class="pick"><input type="checkbox" value="${a.id}"> Pick this one</label><div class="row"><button data-g="${a.id}" ${can?'':'disabled'}>Put it on my POOM</button><a href="https://github.com/jaychugstein/${a.repo}">More about it</a></div></div></article>`).join('');
 const ticked=()=>[...document.querySelectorAll('#games input:checked')].map(i=>GAMES.find(g=>g.id===i.value));
 $('games').onchange=()=>{const n=ticked().length;$('sendpick').disabled=!n||!can;$('sendpick').textContent=n?'Put the '+n+' I ticked on my POOM':'Put the ones I ticked on my POOM'};
-if(!can)$('sendall').disabled=true;
+const allApps=APPS.filter(a=>!a.builtIn),tickedApps=()=>[...document.querySelectorAll('#apps input:checked')].map(i=>APPS.find(a=>a.id===i.value));
+$('allapps').textContent='Put all '+allApps.length+' on my SD card';
+const countApps=()=>{const n=tickedApps().length;$('pickapps').disabled=!n||!can;$('pickapps').textContent=n?'Put the '+n+' I ticked on my SD card':'Put the ones I ticked on my SD card';$('approw').classList.toggle('on',n>0)};
+$('apps').onchange=countApps;addEventListener('pageshow',countApps);
+if(!can)$('sendall').disabled=$('allapps').disabled=true;
 let now,games=null,busy=false;
+const kind=()=>APPS.includes(games[0])?'apps':'games';
 sendGames.waiting=on=>{clearTimeout(sendGames.timer);if(on)sendGames.timer=setTimeout(()=>$('wait').hidden=false,6000);else $('wait').hidden=true};
 $('find').onclick=async()=>{try{const p=await navigator.serial.requestPort({filters:[{usbVendorId:0x303A}]});if(!EXTRA.includes(p))EXTRA.unshift(p)}catch(e){}};
 function state(t,m,{bar=false,help=false,again=false,close=false}={}){$('t').textContent=t;$('m').textContent=m;$('bar').style.display=bar?'':'none';$('help').hidden=!help;$('again').hidden=!again;$('close').hidden=!close;$('more').hidden=!again;$('log').textContent=LOG.join('\n')}
 async function go(){
  let port;try{port=await navigator.serial.requestPort({filters:[{usbVendorId:0x303A}]})}
  catch(e){state('No POOM picked','If it wasn\'t in the list, do this:',{help:true,again:true,close:true});if(!$('box').open)$('box').showModal();return}
- if(!$('box').open)$('box').showModal();busy=true;state(games?'Putting '+(games.length===1?games[0].name:games.length+' games')+' on your POOM':now.name,'Starting…',{bar:true});
+ if(!$('box').open)$('box').showModal();busy=true;state(games?'Putting '+(games.length===1?games[0].name:games.length+' '+kind())+' on your POOM':now.name,'Starting…',{bar:true});
  const show=(w,k)=>{$('bar').firstElementChild.style.width=(k*100)+'%';if(w!=='done')$('m').textContent=w+(k>.06&&k<.95?' '+Math.round(k*100)+'%':'')+' Keep it plugged in.'};
  try{if(games){await sendGames(games,port,show,sendGames.helperIn);
-   state(games.length===1?games[0].name+' is on your POOM':'Your '+games.length+' games are on your POOM',(games.length===1?'It\'s in JC Collection on your SD card, so it stays there. Everything else on the card is still there too.':'They\'re in JC Collection on your SD card, so they stay there. Everything else on the card is still there too.')+' To play: open THE GAMER, then GAME SLOT, then LOAD NEW BIN. Open JC Collection and pick '+(games.length===1?'it':'a game')+'. Your POOM goes back to its menu by itself in a few seconds.',{close:true});busy=false;return}
+   state(games.length===1?games[0].name+' is on your POOM':'Your '+games.length+' '+kind()+' are on your POOM',(games.length===1?'It\'s in JC Collection on your SD card, so it stays there. Everything else on the card is still there too.':'They\'re in JC Collection on your SD card, so they stay there. Everything else on the card is still there too.')+' To play: open THE GAMER, then GAME SLOT, then LOAD NEW BIN. Open JC Collection and pick '+(games.length===1?'it':kind()==='apps'?'an app':'a game')+'. Your POOM goes back to its menu by itself in a few seconds.',{close:true});busy=false;return}
   await install(now,port,show);
   state(now.name+' is on your POOM','If it isn\'t playing yet, switch the POOM off and on, and it will start by itself. Next time, open THE GAMER, then GAME SLOT, then PLAY CURRENT GAME.',{close:true})}
  catch(e){console.error(e);if(e.helper)state('Almost there','Your POOM has the helper, but it isn\'t answering yet. Switch the POOM off and on, wait for it to say SD CARD HELPER, then click Try again.',{again:true,close:true});
@@ -126,7 +139,7 @@ async function go(){
 const aim=()=>{const e=location.hash.length>1&&$(location.hash.slice(1));if(e&&e.classList.contains('app')){e.scrollIntoView({block:'center'});document.querySelectorAll('.app').forEach(a=>a.classList.toggle('this',a===e))}};addEventListener('hashchange',aim);addEventListener('load',aim);aim();
 $('apps').onclick=e=>{const b=e.target.closest('[data-a]');if(b){games=null;now=APPS.find(a=>a.id===b.dataset.a);go();return}const d=e.target.closest('[data-s]');if(d)send([APPS.find(a=>a.id===d.dataset.s)])};
 $('games').onclick=e=>{const b=e.target.closest('[data-g]');if(b)send([GAMES.find(g=>g.id===b.dataset.g)])};
-const send=l=>{games=l;sendGames.helperIn=false;go()};$('sendall').onclick=()=>send(GAMES);$('sendpick').onclick=()=>send(ticked());
+const send=l=>{games=l;sendGames.helperIn=false;go()};$('sendall').onclick=()=>send(GAMES);$('sendpick').onclick=()=>send(ticked());$('allapps').onclick=()=>send(allApps);$('pickapps').onclick=()=>send(tickedApps());
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText(LOG.join('\n'));$('copy').textContent='Copied'}catch(e){getSelection().selectAllChildren($('log'))}};$('again').onclick=go;$('close').onclick=()=>$('box').close();$('box').oncancel=e=>{if(busy)e.preventDefault()};
 onbeforeunload=e=>{if(busy)e.preventDefault()};
 }</script></body></html>
