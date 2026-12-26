@@ -3,6 +3,7 @@
    on the SD card: see the end.) The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 const APPS=[
+ {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.0',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids.'},
  {id:'OnTheProwl',repo:'On-The-Prowl',name:'ON THE PROWL',v:'1.0',line:'A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. It saves on your SD card.'},
  {id:'PassportPixels',repo:'PASSPORT-PIXELS',name:'PASSPORT PIXELS',v:'1.0',line:'A novelty app: shows the photo in the passport in your hand as pixels. Read only, no Wi-Fi, nothing saved.'},
  {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'2.0.1',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
