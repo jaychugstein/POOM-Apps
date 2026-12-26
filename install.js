@@ -3,6 +3,7 @@
    on the SD card: see the end.) The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 const APPS=[
+ {id:'SuperHamsterBallJr',repo:'SUPER-HAMSTER-BALL-JR',name:'SUPER HAMSTER BALL JR',v:'1.0',line:'A hamster in a ball, in real 3D. Tilt your POOM to tip the whole world and roll him to the goal. Twenty levels, a stunt park, a bowling alley, and one very hungry Mr. Cheeks.'},
  {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.0',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids.'},
  {id:'OnTheProwl',repo:'On-The-Prowl',name:'ON THE PROWL',v:'1.0',line:'A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. It saves on your SD card.'},
  {id:'PassportPixels',repo:'PASSPORT-PIXELS',name:'PASSPORT PIXELS',v:'1.0',line:'A novelty app: shows the photo in the passport in your hand as pixels. Read only, no Wi-Fi, nothing saved.'},

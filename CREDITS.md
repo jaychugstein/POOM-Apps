@@ -19,7 +19,7 @@ The apps and this installer were made by Jay Chugstein and are under the MIT lic
 | Wi-Fi motion and observer code inside the POOM firmware, in BEACON Buddies and PolterPoom | adapted by THE POOM from [ESP32 Marauder](https://github.com/justcallmekoko/ESP32Marauder) | [MIT](licences/esp32-marauder.txt) |
 | [QuickJS-ng](https://github.com/quickjs-ng/quickjs), which runs On The Prowl | Fabrice Bellard, Charlie Gordon and the QuickJS-ng contributors | [MIT](licences/quickjs-ng.txt) |
 | The public IEEE list of who makes which gadget, by way of [oui-data](https://www.npmjs.com/package/oui-data), in KAREN | IEEE, silverwind | [BSD-2-Clause](licences/oui-data.txt) |
-| [Jersey 10](https://github.com/scfried/soft-type-jersey) and [Tiny5](https://github.com/Gissio/font_tiny5) lettering, in KAREN and Lucky Little Lottery | The Soft Type and Tiny5 Project Authors | [SIL OFL 1.1](licences/fonts-ofl.txt) |
+| [Jersey 10](https://github.com/scfried/soft-type-jersey) and [Tiny5](https://github.com/Gissio/font_tiny5) lettering, in KAREN, SUPER HAMSTER BALL JR and Lucky Little Lottery | The Soft Type and Tiny5 Project Authors | [SIL OFL 1.1](licences/fonts-ofl.txt) |
 | [cJSON](https://github.com/DaveGamble/cJSON), in Lucky Little Lottery | Dave Gamble and cJSON contributors | [MIT](licences/cjson.txt) |
 | RFAL, the NFC library and ST25R3916 driver in the POOM firmware's nfcal component, in PASSPORT PIXELS | STMicroelectronics | ST's licence, stated in each file |
 | [OpenJPEG](https://github.com/uclouvain/openjpeg), the JPEG 2000 decoder in PASSPORT PIXELS | the OpenJPEG authors | [BSD-2-Clause](licences/openjpeg.txt) |
