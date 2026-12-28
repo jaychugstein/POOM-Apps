@@ -8,7 +8,7 @@
   <a href="https://jaychugstein.github.io/POOM-Apps/"><img src="images/install.png" alt="Install on your POOM" width="200"></a>
 </p>
 
-Plug in your [POOM](https://github.com/The-POOM/the_poom), pick an app, click **Install**. The apps need no downloads, and only On The Prowl needs an SD card, to save your photos. My 15 Arduboy games are further down, and those go on your SD card.
+Free games and apps for the [POOM](https://github.com/The-POOM/the_poom). They all go on your POOM's SD card, and so do my 15 Arduboy games, further down. Put them all on, or just the ones you want, then play any of them whenever you like, no computer needed.
 
 | | |
 | --- | --- |
@@ -67,14 +67,16 @@ On the POOM, **A** is the outer button and **B** the inner one, and the games' s
 
 ## How to install
 
-1. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/)** in **Chrome or Edge** on a computer.
-2. Switch your POOM off and plug it in, using its right-side port. Hold **A** while you switch it on.
-3. Click **Install**, and pick **USB JTAG/serial debug unit**.
-4. Switch the POOM off and on. Your app starts.
+Everything goes on your POOM's SD card, so you can keep all of it on there and play any of it, no computer needed.
 
-To open it again later: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
+1. Put an SD card in your POOM. Switch it off and plug it into your computer, using its right-side port. Hold **A** while you switch it on.
+2. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/)** in **Chrome or Edge**.
+3. Click **Put all 10 on my SD card**, or tick just the ones you want. Pick **USB JTAG/serial debug unit**, and keep the POOM plugged in while they copy.
+4. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
 
-**Keep them all on your SD card.** The game slot holds just one app at a time, but your SD card can hold every one. On [the install page](https://jaychugstein.github.io/POOM-Apps/), click **Put all 10 on my SD card**, or tick just the ones you want. They go in the **JC Collection** folder on your SD card (`apps/JC Collection`), with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 10, because POOM firmware 1.0.20 and newer already has it, but you can still tick it. To play any of them: **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
+They go in their own folder on the card, `apps/JC Collection`, with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 10, because POOM firmware 1.0.20 and newer already has it, but you can still tick it.
+
+**Just want to play one right now?** Click its **Install** button. It goes straight in the POOM's game slot, which holds one at a time, and it starts when you switch the POOM off and on. To open it again: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
 
 Your POOM needs firmware 1.0.19 or newer. Your progress in each app is kept.
 
