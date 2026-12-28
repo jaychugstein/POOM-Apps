@@ -4,7 +4,7 @@
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 /* builtIn: newer POOM firmware already has it, so the "put them all on my SD card" button leaves it out */
 const APPS=[
- {id:'MortimerManor',repo:'MORTIMER-MANOR',name:'MORTIMER MANOR',v:'1.0.1',line:'A haunted house story. A letter comes in the mail: catch all my ghosts, and you keep the house. 48 rooms, 21 invisible ghosts, and your POOM’s lights lead the way. Has flashing lights.'},
+ {id:'MortimerManor',repo:'MORTIMER-MANOR',name:'MORTIMER MANOR',v:'1.0.3',line:'A haunted house story. A letter comes in the mail: catch all my ghosts, and you keep the house. 48 rooms, 21 invisible ghosts, and your POOM’s lights lead the way. Has flashing lights.'},
  {id:'SuperHamsterBallJr',repo:'SUPER-HAMSTER-BALL-JR',name:'SUPER HAMSTER BALL JR',v:'1.0.2',line:'A hamster in a ball, in real 3D. Tilt your POOM to tip the whole world and roll him to the goal. Twenty levels, a stunt park, a bowling alley, and one very hungry Mr. Cheeks.'},
  {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.0',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids.'},
  {id:'OnTheProwl',repo:'On-The-Prowl',name:'ON THE PROWL',v:'1.2.3',line:'A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. It saves on your SD card.'},
