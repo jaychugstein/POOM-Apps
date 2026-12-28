@@ -12,18 +12,18 @@ Free games and apps for the [POOM](https://github.com/The-POOM/the_poom). They a
 
 | | |
 | --- | --- |
-| [![MORTIMER MANOR](images/MORTIMER-MANOR.png)](https://jaychugstein.github.io/POOM-Apps/#MortimerManor) | [![SUPER HAMSTER BALL JR](images/SUPER-HAMSTER-BALL-JR.png)](https://jaychugstein.github.io/POOM-Apps/#SuperHamsterBallJr) |
-| **[MORTIMER MANOR](https://github.com/jaychugstein/MORTIMER-MANOR)** A haunted house story. Catch all the ghosts and you keep the house. The lights lead you to them. Has flashing lights. | **[SUPER HAMSTER BALL JR](https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR)** A hamster in a ball, in real 3D. Tilt your POOM to roll him to the goal. Twenty levels, a stunt park, and a bowling alley. |
-| [![KAREN](images/KAREN.png)](https://jaychugstein.github.io/POOM-Apps/#Karen) | [![ON THE PROWL](images/On-The-Prowl.png)](https://jaychugstein.github.io/POOM-Apps/#OnTheProwl) |
-| **[KAREN](https://github.com/jaychugstein/KAREN)** Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids. | **[ON THE PROWL](https://github.com/jaychugstein/On-The-Prowl)** A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. |
-| [![PASSPORT PIXELS](images/PASSPORT-PIXELS.png)](https://jaychugstein.github.io/POOM-Apps/#PassportPixels) | [![I'M LOSING MY MARBLES](images/IM-LOSING-MY-MARBLES.png)](https://jaychugstein.github.io/POOM-Apps/#Marbles) |
-| **[PASSPORT PIXELS](https://github.com/jaychugstein/PASSPORT-PIXELS)** A novelty app: shows the photo in the passport in your hand as pixels. Nothing saved, nothing sent. | **[I'M LOSING MY MARBLES](https://github.com/jaychugstein/IM-LOSING-MY-MARBLES)** Tilt the board, roll the marble home, and stay out of the holes. |
-| [![MAGIC POOM BALL](images/MAGIC-POOM.png)](https://jaychugstein.github.io/POOM-Apps/#MagicPoom) | [![POOM BOX](images/POOM-BOX.png)](https://jaychugstein.github.io/POOM-Apps/#PoomBox) |
-| **[MAGIC POOM BALL](https://github.com/jaychugstein/MAGIC-POOM-BALL)** Ask it a question, then shake it. It already knows. | **[POOM BOX](https://github.com/jaychugstein/POOM-BOX)** A party buddy who feels the bass and dances to it. |
-| [![BEACON Buddies](images/BEACON-Buddies.png)](https://jaychugstein.github.io/POOM-Apps/#BeaconBuddies) | [![PolterPoom](images/PolterPoom.png)](https://jaychugstein.github.io/POOM-Apps/#PolterPoom) |
-| **[BEACON Buddies](https://github.com/jaychugstein/BEACON-Buddies)** Creatures made from the wireless signals around you. | **[PolterPoom](https://github.com/jaychugstein/PolterPoom)** Leave it in a dark room and let it hunt for ghosts. |
-| [![Lucky Little Lottery](images/Lucky-Little-Lottery.png)](https://jaychugstein.github.io/POOM-Apps/#LuckyLittleLottery) |  |
-| **[Lucky Little Lottery](https://github.com/jaychugstein/Lucky-Little-Lottery)** A solo Bitcoin miner. Every guess is a real lottery ticket for a real block. |  |
+| [![DIVORCED DOUG'S SLOT CAR RACING](images/DIVORCED-DOUGS-SLOT-CAR-RACING.png)](https://jaychugstein.github.io/POOM-Apps/#DivorcedDougsSlotCarRacing) | [![MORTIMER MANOR](images/MORTIMER-MANOR.png)](https://jaychugstein.github.io/POOM-Apps/#MortimerManor) |
+| **[DIVORCED DOUG'S SLOT CAR RACING](https://github.com/jaychugstein/DIVORCED-DOUGS-SLOT-CAR-RACING)** Karen got the real car. Doug got the slot cars. Tilt your POOM to accelerate, win races, and unlock cars and parts. | **[MORTIMER MANOR](https://github.com/jaychugstein/MORTIMER-MANOR)** A haunted house story. Catch all the ghosts and you keep the house. The lights lead you to them. Has flashing lights. |
+| [![SUPER HAMSTER BALL JR](images/SUPER-HAMSTER-BALL-JR.png)](https://jaychugstein.github.io/POOM-Apps/#SuperHamsterBallJr) | [![KAREN](images/KAREN.png)](https://jaychugstein.github.io/POOM-Apps/#Karen) |
+| **[SUPER HAMSTER BALL JR](https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR)** A hamster in a ball, in real 3D. Tilt your POOM to roll him to the goal. Twenty levels, a stunt park, and a bowling alley. | **[KAREN](https://github.com/jaychugstein/KAREN)** Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids. |
+| [![ON THE PROWL](images/On-The-Prowl.png)](https://jaychugstein.github.io/POOM-Apps/#OnTheProwl) | [![PASSPORT PIXELS](images/PASSPORT-PIXELS.png)](https://jaychugstein.github.io/POOM-Apps/#PassportPixels) |
+| **[ON THE PROWL](https://github.com/jaychugstein/On-The-Prowl)** A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. | **[PASSPORT PIXELS](https://github.com/jaychugstein/PASSPORT-PIXELS)** A novelty app: shows the photo in the passport in your hand as pixels. Nothing saved, nothing sent. |
+| [![I'M LOSING MY MARBLES](images/IM-LOSING-MY-MARBLES.png)](https://jaychugstein.github.io/POOM-Apps/#Marbles) | [![MAGIC POOM BALL](images/MAGIC-POOM.png)](https://jaychugstein.github.io/POOM-Apps/#MagicPoom) |
+| **[I'M LOSING MY MARBLES](https://github.com/jaychugstein/IM-LOSING-MY-MARBLES)** Tilt the board, roll the marble home, and stay out of the holes. | **[MAGIC POOM BALL](https://github.com/jaychugstein/MAGIC-POOM-BALL)** Ask it a question, then shake it. It already knows. |
+| [![POOM BOX](images/POOM-BOX.png)](https://jaychugstein.github.io/POOM-Apps/#PoomBox) | [![BEACON Buddies](images/BEACON-Buddies.png)](https://jaychugstein.github.io/POOM-Apps/#BeaconBuddies) |
+| **[POOM BOX](https://github.com/jaychugstein/POOM-BOX)** A party buddy who feels the bass and dances to it. | **[BEACON Buddies](https://github.com/jaychugstein/BEACON-Buddies)** Creatures made from the wireless signals around you. |
+| [![PolterPoom](images/PolterPoom.png)](https://jaychugstein.github.io/POOM-Apps/#PolterPoom) | [![Lucky Little Lottery](images/Lucky-Little-Lottery.png)](https://jaychugstein.github.io/POOM-Apps/#LuckyLittleLottery) |
+| **[PolterPoom](https://github.com/jaychugstein/PolterPoom)** Leave it in a dark room and let it hunt for ghosts. | **[Lucky Little Lottery](https://github.com/jaychugstein/Lucky-Little-Lottery)** A solo Bitcoin miner. Every guess is a real lottery ticket for a real block. |
 
 ## My 15 Arduboy games, on the POOM
 
@@ -71,10 +71,10 @@ Everything goes on your POOM's SD card, so you can keep all of it on there and p
 
 1. Put an SD card in your POOM. Switch it off and plug it into your computer, using its right-side port. Hold **A** while you switch it on.
 2. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/)** in **Chrome or Edge**.
-3. Click **Put all 10 on my SD card**, or tick just the ones you want. Pick **USB JTAG/serial debug unit**, and keep the POOM plugged in while they copy.
+3. Click **Put all 11 on my SD card**, or tick just the ones you want. Pick **USB JTAG/serial debug unit**, and keep the POOM plugged in while they copy.
 4. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
 
-They go in their own folder on the card, `apps/JC Collection`, with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 10, because POOM firmware 1.0.20 and newer already has it, but you can still tick it.
+They go in their own folder on the card, `apps/JC Collection`, with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 11, because POOM firmware 1.0.20 and newer already has it, but you can still tick it.
 
 **Just want to play one right now?** Click its **Install** button. It goes straight in the POOM's game slot, which holds one at a time, and it starts when you switch the POOM off and on. To open it again: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
 

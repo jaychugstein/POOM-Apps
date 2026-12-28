@@ -3,7 +3,9 @@
    on the SD card: see the end.) The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
 /* builtIn: newer POOM firmware already has it, so the "put them all on my SD card" button leaves it out */
+/* save: the short name it gets on the POOM's SD card, 19 characters at most with the .bin, and no spaces */
 const APPS=[
+ {id:'DivorcedDougsSlotCarRacing',repo:'DIVORCED-DOUGS-SLOT-CAR-RACING',name:'DIVORCED DOUG’S SLOT CAR RACING',v:'1.0',line:'Four-lane slot car racing. Karen got the real car, Doug got the slot cars. Tilt your POOM to accelerate, win 16 races, and unlock cars and parts. On your SD card it’s called DoubleDRacing.',file:'apps/DoubleDRacing.bin',save:'DoubleDRacing'},
  {id:'MortimerManor',repo:'MORTIMER-MANOR',name:'MORTIMER MANOR',v:'1.0.3',line:'A haunted house story. A letter comes in the mail: catch all my ghosts, and you keep the house. 48 rooms, 21 invisible ghosts, and your POOM’s lights lead the way. Has flashing lights.'},
  {id:'SuperHamsterBallJr',repo:'SUPER-HAMSTER-BALL-JR',name:'SUPER HAMSTER BALL JR',v:'1.0.2',line:'A hamster in a ball, in real 3D. Tilt your POOM to tip the whole world and roll him to the goal. Twenty levels, a stunt park, a bowling alley, and one very hungry Mr. Cheeks.'},
  {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.0',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, decides who has money, and trashes everybody. Rude, and not for kids.'},
@@ -189,7 +191,7 @@ async function findHelper(port,ms){
 }
 const WHY={'no card':"The POOM can't open its SD card. Check there's one in it, pushed in all the way, then try again.",'no SD card':"The POOM can't find an SD card. Check there's one in it, pushed in all the way, then try again.",'card full':'The SD card is full. Make some room on it and try again.'};
 async function sendFile(t,game,data,i,n,moved){
- const name=new TextEncoder().encode(SD_FOLDER+'/'+game.id+'.bin'),good=async job=>{const l=await job;if(l!=='OK')throw new Error(l)};
+ const name=new TextEncoder().encode(SD_FOLDER+'/'+(game.save||game.id)+'.bin'),good=async job=>{const l=await job;if(l!=='OK')throw new Error(l)};
  await good(t.ask('B',join(le(i+1,2),le(n,2),le(data.length,4),le(crc32(data,0),4),name),15000));
  for(let at=0;at<data.length;at+=PIECE){await good(t.ask('D',data.subarray(at,at+PIECE),15000));moved(Math.min(data.length,at+PIECE))}
  await good(t.ask('E',undefined,20000));
