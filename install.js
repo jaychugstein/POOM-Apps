@@ -14,12 +14,12 @@ const APPS=[
  {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.2',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, opens a file of hard evidence on every house, and trashes everybody with it. Rude, and not for kids.'},
  {id:'OnTheProwl',repo:'On-The-Prowl',name:'ON THE PROWL',v:'1.2.4',line:'A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. It saves on your SD card.'},
  {id:'PassportPixels',repo:'PASSPORT-PIXELS',name:'PASSPORT PIXELS',v:'1.0',line:'A novelty app: shows the photo in the passport in your hand as pixels. Read only, no Wi-Fi, nothing saved.'},
+ {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.4',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'},
  {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'2.0.1',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
  {id:'MagicPoom',repo:'MAGIC-POOM-BALL',name:'MAGIC POOM BALL',v:'0.7',img:'images/MAGIC-POOM.png',line:'Ask it a question, then shake it. It already knows.'},
  {id:'PoomBox',repo:'POOM-BOX',name:'POOM BOX',v:'0.9',line:'A party buddy who feels the bass and dances to it.'},
  {id:'BeaconBuddies',repo:'BEACON-Buddies',name:'BEACON Buddies',v:'0.9.9',line:'Creatures made from the wireless signals around you.'},
- {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.',builtIn:true},
- {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.4',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'}];
+ {id:'PolterPoom',repo:'PolterPoom',name:'PolterPoom',v:'1.0.3',line:'Leave it in a dark room and let it hunt for ghosts.',builtIn:true}];
 /* Jay Chugstein's Arduboy games, made to play on the POOM. They go on the SD card */
 const GAMES=[
  {id:'BalloonBabe',repo:'Balloon-Babe',name:'Balloon Babe',v:'POOM 1.2.1',line:'Bounce on the pump in time to blow up her balloon, then watch it fly.',img:'images/arduboy/BalloonBabe.png',file:'arduboy/BalloonBabe.bin'},
