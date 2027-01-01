@@ -127,7 +127,7 @@ async function go(){
  let port;try{port=await navigator.serial.requestPort({filters:[{usbVendorId:0x303A}]})}
  catch(e){state('No POOM picked','If it wasn\'t in the list, do this:',{help:true,again:true,close:true});if(!$('box').open)$('box').showModal();return}
  if(!$('box').open)$('box').showModal();busy=true;state(games?'Putting '+(games.length===1?games[0].name:games.length+' '+kind())+' on your POOM':now.name,'Starting…',{bar:true});
- const show=(w,k)=>{$('bar').firstElementChild.style.width=(k*100)+'%';if(w!=='done')$('m').textContent=w+(k>.06&&k<.95?' '+Math.round(k*100)+'%':'')+' Keep it plugged in.'};
+ const show=(w,k)=>{$('bar').firstElementChild.style.width=(k*100)+'%';if(w!=='done')$('m').textContent=w+(k>.06&&k<.95?' '+Math.round(k*100)+(games?'%':'%.'):'')+(games?'':' This takes '+(now.time||'up to 60 seconds')+'.')+' Keep it plugged in.'};
  try{if(games){await sendGames(games,port,show,sendGames.helperIn);
    state(games.length===1?games[0].name+' is on your POOM':'Your '+games.length+' '+kind()+' are on your POOM',(games.length===1?'It\'s in JC Collection on your SD card, so it stays there. Everything else on the card is still there too.':'They\'re in JC Collection on your SD card, so they stay there. Everything else on the card is still there too.')+' To play: open THE GAMER, then GAME SLOT, then LOAD NEW BIN. Open JC Collection and pick '+(games.length===1?'it':kind()==='apps'?'an app':'a game')+'. Your POOM goes back to its menu by itself in a few seconds.',{close:true});busy=false;return}
   await install(now,port,show);

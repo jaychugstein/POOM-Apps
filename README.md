@@ -12,6 +12,8 @@ Free games and apps for the [POOM](https://github.com/The-POOM/the_poom). They a
 
 | | |
 | --- | --- |
+| [![AD BOUNCER](images/AD-BOUNCER.png)](https://jaychugstein.github.io/POOM-Apps/#AdBouncer) | [![NIMBUS](images/NIMBUS.png)](https://jaychugstein.github.io/POOM-Apps/#Nimbus) |
+| **[AD BOUNCER](https://github.com/jaychugstein/AD-BOUNCER)** An ad blocker for your phone, run by a bouncer. Scan his code, tap Join, and he throws the ads out at the door. | **[NIMBUS](https://github.com/jaychugstein/NIMBUS)** The weather, in its lights. Now, the next 12 hours, 3 days and 5 days, for your town. |
 | [![DIVORCED DOUG'S SLOT CAR RACING](images/DIVORCED-DOUGS-SLOT-CAR-RACING.png)](https://jaychugstein.github.io/POOM-Apps/#DivorcedDougsSlotCarRacing) | [![MORTIMER MANOR](images/MORTIMER-MANOR.png)](https://jaychugstein.github.io/POOM-Apps/#MortimerManor) |
 | **[DIVORCED DOUG'S SLOT CAR RACING](https://github.com/jaychugstein/DIVORCED-DOUGS-SLOT-CAR-RACING)** Karen got the real car. Doug got the slot cars. Tilt your POOM to accelerate, win races, and unlock cars and parts. | **[MORTIMER MANOR](https://github.com/jaychugstein/MORTIMER-MANOR)** A haunted house story. Catch all the ghosts and you keep the house. The lights lead you to them. Has flashing lights. |
 | [![SUPER HAMSTER BALL JR](images/SUPER-HAMSTER-BALL-JR.png)](https://jaychugstein.github.io/POOM-Apps/#SuperHamsterBallJr) | [![KAREN](images/KAREN.png)](https://jaychugstein.github.io/POOM-Apps/#Karen) |
@@ -71,10 +73,10 @@ Everything goes on your POOM's SD card, so you can keep all of it on there and p
 
 1. Put an SD card in your POOM. Switch it off and plug it into your computer, using its right-side port. Hold **A** while you switch it on.
 2. Open **[the install page](https://jaychugstein.github.io/POOM-Apps/)** in **Chrome or Edge**.
-3. Click **Put all 11 on my SD card**, or tick just the ones you want. Pick **USB JTAG/serial debug unit**, and keep the POOM plugged in while they copy.
+3. Click **Put all 13 on my SD card**, or tick just the ones you want. Pick **USB JTAG/serial debug unit**, and keep the POOM plugged in while they copy.
 4. On the POOM, open **THE GAMER**, then **GAME SLOT**, then **LOAD NEW BIN**. Open **JC Collection** and pick one.
 
-They go in their own folder on the card, `apps/JC Collection`, with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 11, because POOM firmware 1.0.20 and newer already has it, but you can still tick it.
+They go in their own folder on the card, `apps/JC Collection`, with my Arduboy games, and nothing else on the card is touched. PolterPoom isn't one of the 13, because POOM firmware 1.0.20 and newer already has it, but you can still tick it.
 
 **Just want to play one right now?** Click its **Install** button. It goes straight in the POOM's game slot, which holds one at a time, and it starts when you switch the POOM off and on. To open it again: **THE GAMER**, then **GAME SLOT**, then **PLAY CURRENT GAME**.
 
@@ -94,6 +96,6 @@ Download an app from the [`apps`](apps) folder to your phone. On the POOM, open 
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE), and [CREDITS.md](CREDITS.md) for the work this is built on. Not an official POOM page.
+MIT, except AD BOUNCER, which is [GPL-3.0](licences/gpl-3.0.txt) because the lists in it are. Its code is in [its own repo](https://github.com/jaychugstein/AD-BOUNCER). See [LICENSE](LICENSE), and [CREDITS.md](CREDITS.md) for the work this is built on. Not an official POOM page.
 
 

@@ -2,9 +2,11 @@
    It only ever writes to the game slot, and to the note that says what to start next. (The Arduboy games can also go
    on the SD card: see the end.) The POOM's own firmware
    and saves aren't touched. It looks at the POOM's own map of its memory first, and stops if it isn't a POOM. */
+/* time: how long it takes to install, shown while it does */
 /* builtIn: newer POOM firmware already has it, so the "put them all on my SD card" button leaves it out */
 /* save: the short name it gets on the POOM's SD card, 19 characters at most with the .bin, and no spaces */
 const APPS=[
+ {id:'AdBouncer',repo:'AD-BOUNCER',name:'AD BOUNCER',v:'1.0',time:'around 60 seconds',line:'An ad blocker for your phone, run by a bouncer. Scan his code, tap Join, and he throws the ads out at the door. Works with iPhone and Android. On an iPhone, turn off Use Connectivity Assist for his Wi-Fi, or the ads come back. Has flashing lights.'},
  {id:'Nimbus',repo:'NIMBUS',name:'NIMBUS',v:'1.1',line:'The weather, in its lights. Joins your Wi-Fi, finds your town, and shows now, the next 12 hours, 3 days and 5 days. The lights play the sky, with lightning flashes and a light show. Has flashing lights.'},
  {id:'DivorcedDougsSlotCarRacing',repo:'DIVORCED-DOUGS-SLOT-CAR-RACING',name:'DIVORCED DOUG’S SLOT CAR RACING',v:'1.1',line:'Four-lane slot car racing. Karen got the real car, Doug got the slot cars. Tilt your POOM to accelerate, win 16 races, and unlock cars and parts. On your SD card it’s called DoubleDRacing.',file:'apps/DoubleDRacing.bin',save:'DoubleDRacing'},
  {id:'MortimerManor',repo:'MORTIMER-MANOR',name:'MORTIMER MANOR',v:'1.0.3',line:'A haunted house story. A letter comes in the mail: catch all my ghosts, and you keep the house. 48 rooms, 21 invisible ghosts, and your POOM’s lights lead the way. Has flashing lights.'},
