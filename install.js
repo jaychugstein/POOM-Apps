@@ -13,7 +13,7 @@ const APPS=[
  {id:'SuperHamsterBallJr',repo:'SUPER-HAMSTER-BALL-JR',name:'SUPER HAMSTER BALL JR',v:'1.1',line:'A hamster in a ball, in real 3D. Tilt your POOM to tip the whole world and roll him to the goal. Twenty levels, a stunt park, a bowling alley, and one very hungry Mr. Cheeks.'},
  {id:'Karen',repo:'KAREN',name:'KAREN',v:'1.2',line:'Your nosey neighbour. She listens to the Wi-Fi, Bluetooth and Zigbee on your street, opens a file of hard evidence on every house, and trashes everybody with it. Rude, and not for kids.'},
  {id:'OnTheProwl',repo:'On-The-Prowl',name:'ON THE PROWL',v:'1.2.4',line:'A big nature adventure. Walk all over Borea with Jerry the ferret, lift your POOM like a camera, and find 151 wild creatures. It saves on your SD card.'},
- {id:'PassportPixels',repo:'PASSPORT-PIXELS',name:'PASSPORT PIXELS',v:'1.0',line:'A novelty app: shows the photo in the passport in your hand as pixels. Read only, no Wi-Fi, nothing saved.'},
+ {id:'PassportPixels',repo:'PASSPORT-PIXELS',name:'PASSPORT PIXELS',v:'1.0.1',line:'A novelty app: shows the photo in the passport in your hand as pixels. Read only, no Wi-Fi, nothing saved.'},
  {id:'LuckyLittleLottery',repo:'Lucky-Little-Lottery',name:'Lucky Little Lottery',v:'1.0.4',line:'A solo Bitcoin miner. Every guess is a real lottery ticket for a real block.'},
  {id:'Marbles',repo:'IM-LOSING-MY-MARBLES',name:'I’M LOSING MY MARBLES',v:'2.0.1',line:'Tilt the board, roll the marble home, and stay out of the holes.'},
  {id:'MagicPoom',repo:'MAGIC-POOM-BALL',name:'MAGIC POOM BALL',v:'0.7',img:'images/MAGIC-POOM.png',line:'Ask it a question, then shake it. It already knows.'},
